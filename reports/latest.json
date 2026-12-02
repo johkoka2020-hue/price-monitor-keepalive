@@ -1,11 +1,8 @@
 {
- "date": "2026-12-02-t3",
- "checkedAt": "2026-12-02T15:14:00.000Z",
+ "date": "2026-12-02",
+ "checkedAt": "2026-12-02T14:38:31.619Z",
  "brand": "hervy",
- "firstRun": false,
- "test": true,
- "force": true,
- "testNote": "TEST ENTRY - not a real price. Added so the phone can test the automatic notification. Removed by the next real daily run.",
+ "firstRun": true,
  "totals": {
   "products": 122,
   "byStore": {
@@ -13,20 +10,10 @@
    "hyperone": 13,
    "cairosales": 76
   },
-  "changed": 1,
+  "changed": 0,
   "new": 0,
   "gone": 0,
   "outOfStock": 0
  },
- "changes": [
-  {
-   "store": "test",
-   "id": "TEST-NOTIFY-3",
-   "name": "تجربة إشعار - غلاية هيرفي 2 لتر",
-   "oldPrice": 199,
-   "newPrice": 139,
-   "url": "",
-   "test": true
-  }
- ]
+ "changes": []
 }
