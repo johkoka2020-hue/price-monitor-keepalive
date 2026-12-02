@@ -35,7 +35,7 @@ jobs:
           sleep 5
 
       - name: Compare today with yesterday
-        run: node watch.mjs
+        run: node scripts/watch.mjs
 
       - name: Save the result
         run: |
