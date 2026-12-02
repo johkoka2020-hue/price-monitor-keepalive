@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02-t2",
- "checkedAt": "2026-12-02T14:38:31.619Z",
+ "date": "2026-12-02-t3",
+ "checkedAt": "2026-12-02T15:14:00.000Z",
  "brand": "hervy",
  "firstRun": false,
  "test": true,
@@ -21,10 +21,10 @@
  "changes": [
   {
    "store": "test",
-   "id": "TEST-NOTIFY-2",
+   "id": "TEST-NOTIFY-3",
    "name": "تجربة إشعار - غلاية هيرفي 2 لتر",
    "oldPrice": 199,
-   "newPrice": 149,
+   "newPrice": 139,
    "url": "",
    "test": true
   }
