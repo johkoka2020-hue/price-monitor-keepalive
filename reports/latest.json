@@ -1,11 +1,8 @@
 {
- "date": "2026-12-02-t4",
- "checkedAt": "2026-12-02T15:27:00.000Z",
+ "date": "2026-12-02",
+ "checkedAt": "2026-12-02T14:38:31.619Z",
  "brand": "hervy",
- "firstRun": false,
- "test": true,
- "force": true,
- "testNote": "TEST ENTRY - not a real price. Background notification test for 1.4. Removed after the test.",
+ "firstRun": true,
  "totals": {
   "products": 122,
   "byStore": {
@@ -13,20 +10,10 @@
    "hyperone": 13,
    "cairosales": 76
   },
-  "changed": 1,
+  "changed": 0,
   "new": 0,
   "gone": 0,
   "outOfStock": 0
  },
- "changes": [
-  {
-   "store": "test",
-   "id": "TEST-NOTIFY-4",
-   "name": "تجربة إشعار - مروحة هيرفي 18 بوصة",
-   "oldPrice": 1299,
-   "newPrice": 1149,
-   "url": "",
-   "test": true
-  }
- ]
+ "changes": []
 }
