@@ -1,0 +1,50 @@
+name: Daily Hervy price review
+
+
+# Once a day this job asks the price app for every Hervy product at the three
+# stores, compares it with the prices saved from the previous run, and commits
+# what moved. The app and the assistant both read reports/latest.json.
+
+
+on:
+  schedule:
+    # 07:00 UTC = 09:00 in Cairo
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+
+permissions:
+  contents: write
+
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Wake the app first
+        run: |
+          curl -s -o /dev/null -w "wake HTTP %{http_code}\n" --max-time 90 https://pc-11beb4c93548b0b3.onrender.com/ || true
+          sleep 5
+
+      - name: Compare today with yesterday
+        run: node scripts/watch.mjs
+
+      - name: Save the result
+        run: |
+          git config user.name "price watch"
+          git config user.email "price-watch@users.noreply.github.com"
+          git add prices reports
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "Price review $(date -u +%Y-%m-%d)"
+            git push
+          fi
