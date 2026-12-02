@@ -1,11 +1,8 @@
 {
- "date": "2026-12-02-t5",
- "checkedAt": "2026-12-02T15:37:00.000Z",
+ "date": "2026-12-02",
+ "checkedAt": "2026-12-02T14:38:31.619Z",
  "brand": "hervy",
- "firstRun": false,
- "test": true,
- "force": true,
- "testNote": "TEST ENTRY - not a real price. History-screen test for 1.5. Removed after the test.",
+ "firstRun": true,
  "totals": {
   "products": 122,
   "byStore": {
@@ -13,20 +10,10 @@
    "hyperone": 13,
    "cairosales": 76
   },
-  "changed": 1,
+  "changed": 0,
   "new": 0,
   "gone": 0,
   "outOfStock": 0
  },
- "changes": [
-  {
-   "store": "almorshedy",
-   "id": "TEST-NOTIFY-5",
-   "name": "تجربة إشعار - غسالة هيرفي 7 كيلو",
-   "oldPrice": 8999,
-   "newPrice": 8499,
-   "url": "https://almorshedy.com",
-   "test": true
-  }
- ]
+ "changes": []
 }
