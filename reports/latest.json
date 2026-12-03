@@ -1,8 +1,8 @@
 {
- "date": "2026-12-02",
- "checkedAt": "2026-12-02T14:38:31.619Z",
+ "date": "2026-12-03",
+ "checkedAt": "2026-12-03T07:23:51.152Z",
  "brand": "hervy",
- "firstRun": true,
+ "firstRun": false,
  "totals": {
   "products": 122,
   "byStore": {
@@ -10,10 +10,22 @@
    "hyperone": 13,
    "cairosales": 76
   },
-  "changed": 0,
+  "changed": 1,
   "new": 0,
   "gone": 0,
   "outOfStock": 0
  },
- "changes": []
+ "changes": [
+  {
+   "kind": "price",
+   "store": "cairosales",
+   "storeAr": "كايرو سيلز",
+   "name": "هيرفي غلاية مياه كريستال بلاستيك 1.7 لتر لون أسود H-10255",
+   "oldPrice": 770,
+   "newPrice": 819,
+   "pct": 6.4,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-crystal-water-kettle-17-liter-plastic-10255.html"
+  }
+ ]
 }

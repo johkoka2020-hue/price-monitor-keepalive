@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-02T14:38:31.666Z",
+ "savedAt": "2026-12-03T07:23:51.207Z",
  "items": [
   {
    "store": "almorshedy",
@@ -463,21 +463,21 @@
   },
   {
    "store": "cairosales",
-   "id": "44139",
-   "name": "هيرفي غلاية مياه كريستال بلاستيك 1.7 لتر لون أسود H-10255",
-   "price": 770,
-   "oldPrice": 837,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-crystal-water-kettle-17-liter-plastic-10255.html"
-  },
-  {
-   "store": "cairosales",
    "id": "48399",
    "name": "هيرفي مضرب بيض 400 وات 5 سرعات لون أبيض HM-001-WH",
    "price": 785,
    "oldPrice": 853,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-400w-5-speed-2-stainless-whisks-doughs-white-hm-001-wh.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "44139",
+   "name": "هيرفي غلاية مياه كريستال بلاستيك 1.7 لتر لون أسود H-10255",
+   "price": 819,
+   "oldPrice": 890,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-crystal-water-kettle-17-liter-plastic-10255.html"
   },
   {
    "store": "cairosales",
