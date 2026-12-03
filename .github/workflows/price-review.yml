@@ -8,8 +8,9 @@ name: Daily Hervy price review
 
 on:
   schedule:
-    # 07:00 UTC = 09:00 in Cairo
-    - cron: '0 7 * * *'
+    # 07:17 UTC = 09:17 in Cairo (offset from the hour: GitHub drops
+    # scheduled runs queued exactly at :00 when its runners are busy)
+    - cron: '17 7 * * *'
   workflow_dispatch:
 
 
