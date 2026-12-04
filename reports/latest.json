@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "checkedAt": "2026-12-03T07:23:51.152Z",
+ "date": "2026-12-04",
+ "checkedAt": "2026-12-04T07:56:59.052Z",
  "brand": "hervy",
  "firstRun": false,
  "totals": {
@@ -20,12 +20,12 @@
    "kind": "price",
    "store": "cairosales",
    "storeAr": "كايرو سيلز",
-   "name": "هيرفي غلاية مياه كريستال بلاستيك 1.7 لتر لون أسود H-10255",
-   "oldPrice": 770,
-   "newPrice": 819,
-   "pct": 6.4,
+   "name": "هيرفي خلاط مع مطحنتين قدرة 600 واط سرعتان خاصية التيربو لون ابيض B-011W",
+   "oldPrice": 1349,
+   "newPrice": 1439,
+   "pct": 6.7,
    "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-crystal-water-kettle-17-liter-plastic-10255.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-blender-2-grinders-turbo-16l-600-watt-2-speed-turbo-white-b-011w.html"
   }
  ]
 }

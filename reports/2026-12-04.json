@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-04",
+ "checkedAt": "2026-12-04T07:56:59.052Z",
+ "brand": "hervy",
+ "firstRun": false,
+ "totals": {
+  "products": 122,
+  "byStore": {
+   "almorshedy": 33,
+   "hyperone": 13,
+   "cairosales": 76
+  },
+  "changed": 1,
+  "new": 0,
+  "gone": 0,
+  "outOfStock": 0
+ },
+ "changes": [
+  {
+   "kind": "price",
+   "store": "cairosales",
+   "storeAr": "كايرو سيلز",
+   "name": "هيرفي خلاط مع مطحنتين قدرة 600 واط سرعتان خاصية التيربو لون ابيض B-011W",
+   "oldPrice": 1349,
+   "newPrice": 1439,
+   "pct": 6.7,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-blender-2-grinders-turbo-16l-600-watt-2-speed-turbo-white-b-011w.html"
+  }
+ ]
+}
