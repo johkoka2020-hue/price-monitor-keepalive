@@ -8,9 +8,11 @@ name: Daily Hervy price review
 
 on:
   schedule:
-    # 07:17 UTC = 09:17 in Cairo (offset from the hour: GitHub drops
-    # scheduled runs queued exactly at :00 when its runners are busy)
-    - cron: '17 7 * * *'
+    # 09:17 Cairo is 07:17 UTC. GitHub drops scheduled runs when its runners
+    # are busy, and a dropped daily run means no report at all that day, so
+    # this tries every hour from 07:17 to 11:17 UTC. The first attempt that
+    # finds no report for today does the work; the rest exit immediately.
+    - cron: '17 7-11 * * *'
   workflow_dispatch:
 
 
@@ -37,6 +39,12 @@ jobs:
 
       - name: Compare today with yesterday
         run: |
+          TODAY=$(date -u +%F)
+          if [ -f reports/latest.json ] && grep -q "\"date\": \"$TODAY\"" reports/latest.json; then
+            echo "Already produced today's report ($TODAY) - nothing to do."
+            exit 0
+          fi
+
           cat > /tmp/watch.mjs <<'JS'
           // Daily Hervy price review.
           // Asks the app for the full brand list at every store, compares it with the
