@@ -219,5 +219,10 @@ jobs:
             echo "nothing to commit"
           else
             git commit -m "Price review $(date -u +%Y-%m-%d)"
-            git push
+            # another commit can land while this job runs; rebase and retry instead of failing the push
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main >/dev/null 2>&1 || true
+              if git push; then break; fi
+              sleep 5
+            done
           fi
