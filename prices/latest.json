@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-04T07:56:59.095Z",
+ "savedAt": "2026-12-05T07:54:22.582Z",
  "items": [
   {
    "store": "almorshedy",
@@ -300,6 +300,33 @@
    "url": "https://almorshedymarts.net/ar/products/hervy-h-10071-food-processor-1000-watt-2-speeds-white"
   },
   {
+   "store": "almorshedy",
+   "id": "796474",
+   "name": "مبرد مياه هيرفي، بحافظة، 2 حنفية،بارد/ساخن، WD-001 - أسود فضي",
+   "price": 6299,
+   "oldPrice": 6999,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervey-wd-001-water-dispenser-with-case-2-taps-cold-hot-black-silver"
+  },
+  {
+   "store": "almorshedy",
+   "id": "785944",
+   "name": "ميكروويف هيرفي، 30 لتر، 950 وات، ديجيتال - اسود",
+   "price": 6459,
+   "oldPrice": 7159,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervy-microwave-30-liter-950-watt-digital-black"
+  },
+  {
+   "store": "almorshedy",
+   "id": "796475",
+   "name": "مبرد مياه بثلاجة هيرفي، 2 حنفية،بارد/ساخن، WD-002 - أسود",
+   "price": 7035,
+   "oldPrice": null,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervey-wd-002-water-dispenser-with-refrigerator-2-taps-cold-hot-black"
+  },
+  {
    "store": "hyperone",
    "id": "6223007910033",
    "name": "غلاية مياه ستانلس ستيل هيرفي - 1.7لتر - 2000وات - قاعدة دوارة 360 درجة - أتيكا",
@@ -346,15 +373,6 @@
   },
   {
    "store": "hyperone",
-   "id": "6223007910279",
-   "name": "مسطح كهرباء عين واحدة فلامي هيرفي - 1500وات - التحكم في الثرموستات - فضي",
-   "price": 1279,
-   "oldPrice": null,
-   "inStock": true,
-   "url": "https://www.hyperone.com.eg/ar/product/1-1500-6223007910279"
-  },
-  {
-   "store": "hyperone",
    "id": "6223007910866",
    "name": "كبة هيرفي - 2لتر - 700وات - 6 شفرات ستانلس ستيل - مقشرة ثوم - أسود - C-001",
    "price": 1689,
@@ -364,30 +382,12 @@
   },
   {
    "store": "hyperone",
-   "id": "6223007910781",
-   "name": "مروحة استاند هيرفي - 18 بوصة - 3 سرعات - موتور من النحاس - أسود - SF-001",
-   "price": 1780,
-   "oldPrice": null,
-   "inStock": true,
-   "url": "https://www.hyperone.com.eg/ar/product/18-6223007910781"
-  },
-  {
-   "store": "hyperone",
    "id": "6223007910095",
    "name": "خلاط ستورمي هيرفي - 1.5لتر - 600 وات - خاصية التربو - أبيض",
    "price": 1799,
    "oldPrice": null,
    "inStock": true,
    "url": "https://www.hyperone.com.eg/ar/product/600-6223007910095"
-  },
-  {
-   "store": "hyperone",
-   "id": "6223007910798",
-   "name": "مروحة حائط هيرفي - 18 بوصة - 3 سرعات - 6 ريشة - اسود - WF-001",
-   "price": 1839,
-   "oldPrice": null,
-   "inStock": true,
-   "url": "https://www.hyperone.com.eg/ar/product/wf-18-001-6223007910798"
   },
   {
    "store": "hyperone",

@@ -1,31 +1,86 @@
 {
- "date": "2026-12-04",
- "checkedAt": "2026-12-04T07:56:59.052Z",
+ "date": "2026-12-05",
+ "checkedAt": "2026-12-05T07:54:22.555Z",
  "brand": "hervy",
  "firstRun": false,
  "totals": {
   "products": 122,
   "byStore": {
-   "almorshedy": 33,
-   "hyperone": 13,
+   "almorshedy": 36,
+   "hyperone": 10,
    "cairosales": 76
   },
-  "changed": 1,
-  "new": 0,
-  "gone": 0,
+  "changed": 0,
+  "new": 3,
+  "gone": 3,
   "outOfStock": 0
  },
  "changes": [
   {
-   "kind": "price",
-   "store": "cairosales",
-   "storeAr": "كايرو سيلز",
-   "name": "هيرفي خلاط مع مطحنتين قدرة 600 واط سرعتان خاصية التيربو لون ابيض B-011W",
-   "oldPrice": 1349,
-   "newPrice": 1439,
-   "pct": 6.7,
+   "kind": "new",
+   "store": "almorshedy",
+   "storeAr": "المرشدي",
+   "name": "مبرد مياه هيرفي، بحافظة، 2 حنفية،بارد/ساخن، WD-001 - أسود فضي",
+   "oldPrice": null,
+   "newPrice": 6299,
+   "pct": 0,
    "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-blender-2-grinders-turbo-16l-600-watt-2-speed-turbo-white-b-011w.html"
+   "url": "https://almorshedymarts.net/ar/products/hervey-wd-001-water-dispenser-with-case-2-taps-cold-hot-black-silver"
+  },
+  {
+   "kind": "new",
+   "store": "almorshedy",
+   "storeAr": "المرشدي",
+   "name": "ميكروويف هيرفي، 30 لتر، 950 وات، ديجيتال - اسود",
+   "oldPrice": null,
+   "newPrice": 6459,
+   "pct": 0,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervy-microwave-30-liter-950-watt-digital-black"
+  },
+  {
+   "kind": "new",
+   "store": "almorshedy",
+   "storeAr": "المرشدي",
+   "name": "مبرد مياه بثلاجة هيرفي، 2 حنفية،بارد/ساخن، WD-002 - أسود",
+   "oldPrice": null,
+   "newPrice": 7035,
+   "pct": 0,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervey-wd-002-water-dispenser-with-refrigerator-2-taps-cold-hot-black"
+  },
+  {
+   "kind": "gone",
+   "store": "hyperone",
+   "storeAr": "هايبر وان",
+   "name": "مسطح كهرباء عين واحدة فلامي هيرفي - 1500وات - التحكم في الثرموستات - فضي",
+   "oldPrice": 1279,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://www.hyperone.com.eg/ar/product/1-1500-6223007910279"
+  },
+  {
+   "kind": "gone",
+   "store": "hyperone",
+   "storeAr": "هايبر وان",
+   "name": "مروحة استاند هيرفي - 18 بوصة - 3 سرعات - موتور من النحاس - أسود - SF-001",
+   "oldPrice": 1780,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://www.hyperone.com.eg/ar/product/18-6223007910781"
+  },
+  {
+   "kind": "gone",
+   "store": "hyperone",
+   "storeAr": "هايبر وان",
+   "name": "مروحة حائط هيرفي - 18 بوصة - 3 سرعات - 6 ريشة - اسود - WF-001",
+   "oldPrice": 1839,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://www.hyperone.com.eg/ar/product/wf-18-001-6223007910798"
   }
  ]
 }
