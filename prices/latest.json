@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-05T07:54:22.582Z",
+ "savedAt": "2026-12-06T07:53:45.790Z",
  "items": [
   {
    "store": "almorshedy",
@@ -688,6 +688,15 @@
   },
   {
    "store": "cairosales",
+   "id": "23702",
+   "name": "هيرفي مالتي اكت كيتشن ماشين 1000 وات H-10071",
+   "price": 3409,
+   "oldPrice": 3705,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-multi-act-kitchen-machine-1000-watt-h-10071.html"
+  },
+  {
+   "store": "cairosales",
    "id": "46903",
    "name": "هيرفى مبرد مياه 2 حنفية بحافظة لون اسود WD-001-10835",
    "price": 5759,
@@ -865,15 +874,6 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-liter-2000-watt-black-kfl002.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "23702",
-   "name": "هيرفي مالتي اكت كيتشن ماشين 1000 وات H-10071",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-multi-act-kitchen-machine-1000-watt-h-10071.html"
   },
   {
    "store": "cairosales",

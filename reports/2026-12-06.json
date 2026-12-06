@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-06",
+ "checkedAt": "2026-12-06T07:53:45.674Z",
+ "brand": "hervy",
+ "firstRun": false,
+ "totals": {
+  "products": 122,
+  "byStore": {
+   "almorshedy": 36,
+   "hyperone": 10,
+   "cairosales": 76
+  },
+  "changed": 0,
+  "new": 0,
+  "gone": 0,
+  "outOfStock": 0
+ },
+ "changes": []
+}
