@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-07",
+ "checkedAt": "2026-12-07T07:53:39.108Z",
+ "brand": "hervy",
+ "firstRun": false,
+ "totals": {
+  "products": 118,
+  "byStore": {
+   "almorshedy": 36,
+   "hyperone": 6,
+   "cairosales": 76
+  },
+  "changed": 0,
+  "new": 0,
+  "gone": 4,
+  "outOfStock": 0
+ },
+ "changes": [
+  {
+   "kind": "gone",
+   "store": "hyperone",
+   "storeAr": "هايبر وان",
+   "name": "شفاط حائط فينتو هيرفي - 20سم - 5 ريشة - اطار بلاستيك - أبيض",
+   "oldPrice": 799,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://www.hyperone.com.eg/ar/product/20-6223007910453"
+  },
+  {
+   "kind": "gone",
+   "store": "hyperone",
+   "storeAr": "هايبر وان",
+   "name": "خلاط يدوي هيرفي - 450وات - شفرات ستانلس ستيل - رمادي - HB-001",
+   "oldPrice": 899,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://www.hyperone.com.eg/ar/product/hb-450-01-6223007910774"
+  },
+  {
+   "kind": "gone",
+   "store": "hyperone",
+   "storeAr": "هايبر وان",
+   "name": "محضر طعام مالتي اكت هيرفي - 1000وات - وعاء 1.5لتر - مفرمة 1لتر - 30 وظيفة - أسود",
+   "oldPrice": 3727,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://www.hyperone.com.eg/ar/product/1000-6223007910729"
+  },
+  {
+   "kind": "gone",
+   "store": "hyperone",
+   "storeAr": "هايبر وان",
+   "name": "ميكروويف هيرفي - 30لتر - 950وات - شاشة ديجيتال - أسود",
+   "oldPrice": 7159,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://www.hyperone.com.eg/ar/product/30-950-6223007910767"
+  }
+ ]
+}

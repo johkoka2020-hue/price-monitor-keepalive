@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-06T07:53:45.790Z",
+ "savedAt": "2026-12-07T07:53:39.158Z",
  "items": [
   {
    "store": "almorshedy",
@@ -337,24 +337,6 @@
   },
   {
    "store": "hyperone",
-   "id": "6223007910453",
-   "name": "شفاط حائط فينتو هيرفي - 20سم - 5 ريشة - اطار بلاستيك - أبيض",
-   "price": 799,
-   "oldPrice": null,
-   "inStock": true,
-   "url": "https://www.hyperone.com.eg/ar/product/20-6223007910453"
-  },
-  {
-   "store": "hyperone",
-   "id": "6223007910774",
-   "name": "خلاط يدوي هيرفي - 450وات - شفرات ستانلس ستيل - رمادي - HB-001",
-   "price": 899,
-   "oldPrice": null,
-   "inStock": true,
-   "url": "https://www.hyperone.com.eg/ar/product/hb-450-01-6223007910774"
-  },
-  {
-   "store": "hyperone",
    "id": "6223007910255",
    "name": "غلاية مياه كريستال هيرفي - 1.7لتر - 1500وات -  قاعدة دوارة 360° - اسود",
    "price": 909,
@@ -391,30 +373,12 @@
   },
   {
    "store": "hyperone",
-   "id": "6223007910729",
-   "name": "محضر طعام مالتي اكت هيرفي - 1000وات - وعاء 1.5لتر - مفرمة 1لتر - 30 وظيفة - أسود",
-   "price": 3727,
-   "oldPrice": null,
-   "inStock": true,
-   "url": "https://www.hyperone.com.eg/ar/product/1000-6223007910729"
-  },
-  {
-   "store": "hyperone",
    "id": "6223007910842",
    "name": "مبرد مياه هيرفي - 2 حنفية - ثلاجة - أسود - WD-002",
    "price": 7035,
    "oldPrice": null,
    "inStock": true,
    "url": "https://www.hyperone.com.eg/ar/product/wd-2-002-6223007910842"
-  },
-  {
-   "store": "hyperone",
-   "id": "6223007910767",
-   "name": "ميكروويف هيرفي - 30لتر - 950وات - شاشة ديجيتال - أسود",
-   "price": 7159,
-   "oldPrice": null,
-   "inStock": true,
-   "url": "https://www.hyperone.com.eg/ar/product/30-950-6223007910767"
   },
   {
    "store": "cairosales",
