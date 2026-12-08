@@ -8,11 +8,13 @@ name: Daily Hervy price review
 
 on:
   schedule:
-    # 09:17 Cairo is 07:17 UTC. GitHub drops scheduled runs when its runners
-    # are busy, and a dropped daily run means no report at all that day, so
-    # this tries every hour from 07:17 to 11:17 UTC. The first attempt that
-    # finds no report for today does the work; the rest exit immediately.
-    - cron: '17 7-11 * * *'
+    # 09:17 Cairo is 07:17 UTC, which is exactly when the report is wanted.
+    # GitHub runs a scheduled job in this repo about once an hour, often 40-60
+    # minutes late, and drops the other slots, so a window that starts at 07:17
+    # has no slack and the report lands late or not at all. Starting at 03:00
+    # UTC gives four hours of slack: the first firing that finds no report for
+    # today does the work, and every later firing exits immediately.
+    - cron: '*/10 3-9 * * *'
   workflow_dispatch:
 
 
