@@ -8,16 +8,15 @@ name: Daily Hervy price review
 
 on:
   schedule:
-    # 09:17 Cairo is 07:17 UTC, which is exactly when the report is wanted.
-    # GitHub runs a scheduled job in this repo about once an hour, often 40-60
-    # minutes late, and drops the other slots, so a window that starts at 07:17
-    # has no slack. Starting at 03:00 UTC gives four hours of it.
+    # GitHub runs a scheduled job in this repo about once an hour and drops the
+    # other slots, so the window is wide (03:00-16:59 UTC, 05:00-18:59 Cairo)
+    # rather than a single slot that could be skipped.
     #
-    # A later run re-fetches and replaces the same day's report when the file on
-    # disk is more than three hours old, so the morning review reads a snapshot
-    # from close to 07:00 UTC instead of a frozen 05:00 one. Every run measures
-    # against the same baseline (the last snapshot from before today), so
-    # replacing the file can never duplicate an alert.
+    # Each run re-fetches and replaces the same day's report when the file on
+    # disk is more than an hour old, so the day's report keeps moving instead of
+    # freezing at the first run. Every run measures against the same baseline
+    # (the last snapshot from before today), so replacing the file can never
+    # duplicate an alert.
     - cron: "*/10 3-16 * * *"
   workflow_dispatch:
 
@@ -68,7 +67,7 @@ jobs:
           const SNAPSHOT = 'prices/latest.json';
           const BASELINE = 'prices/baseline.json';
           const REPORT = 'reports/latest.json';
-          const FRESH_HOURS = 3;
+          const FRESH_HOURS = 1;
           const STORE_AR = { almorshedy: 'المرشدي', hyperone: 'هايبر وان', cairosales: 'كايرو سيلز' };
 
           function readJson(file) {
@@ -81,9 +80,10 @@ jobs:
 
           const today = new Date().toISOString().slice(0, 10);
 
-          // A report younger than three hours is good enough. A later run
-          // re-fetches and replaces the same day's file, so the morning review
-          // is not reading a snapshot from hours ago.
+          // A report younger than an hour is good enough. Scheduled runs come
+          // about once an hour, so each one refreshes and the day's report keeps
+          // moving. A refresh replaces the same day's file and re-measures
+          // against the same baseline, so it cannot duplicate an alert.
           const existing = readJson(`reports/${today}.json`);
           if (existing) {
             const written = Date.parse(existing.writtenAt || existing.checkedAt || '');
