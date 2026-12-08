@@ -1,9 +1,9 @@
 {
  "date": "2026-12-08",
- "checkedAt": "2026-12-08T11:44:49.069Z",
- "writtenAt": "2026-12-08T11:44:49.225Z",
- "runOrigin": "workflow_dispatch",
- "runId": "48052677780",
+ "checkedAt": "2026-12-08T12:54:30.967Z",
+ "writtenAt": "2026-12-08T12:54:31.017Z",
+ "runOrigin": "schedule",
+ "runId": "48064428693",
  "firstRun": false,
  "brand": "hervy",
  "totals": {
