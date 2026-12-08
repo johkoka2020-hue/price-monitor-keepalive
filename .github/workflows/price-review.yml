@@ -1,9 +1,9 @@
 name: Daily Hervy price review
 
 
-# Once a day this job asks the price app for every Hervy product at the three
-# stores, compares it with the prices saved from the previous run, and commits
-# what moved. The app and the assistant both read reports/latest.json.
+# Asks the price app for every Hervy product at the three stores, compares it
+# with the last snapshot from before today, and commits what moved. The app and
+# the assistant both read reports/latest.json.
 
 
 on:
@@ -11,9 +11,13 @@ on:
     # 09:17 Cairo is 07:17 UTC, which is exactly when the report is wanted.
     # GitHub runs a scheduled job in this repo about once an hour, often 40-60
     # minutes late, and drops the other slots, so a window that starts at 07:17
-    # has no slack and the report lands late or not at all. Starting at 03:00
-    # UTC gives four hours of slack: the first firing that finds no report for
-    # today does the work, and every later firing exits immediately.
+    # has no slack. Starting at 03:00 UTC gives four hours of it.
+    #
+    # A later run re-fetches and replaces the same day's report when the file on
+    # disk is more than three hours old, so the morning review reads a snapshot
+    # from close to 07:00 UTC instead of a frozen 05:00 one. Every run measures
+    # against the same baseline (the last snapshot from before today), so
+    # replacing the file can never duplicate an alert.
     - cron: '*/10 3-9 * * *'
   workflow_dispatch:
 
@@ -39,31 +43,59 @@ jobs:
           curl -s -o /dev/null -w "wake HTTP %{http_code}\n" --max-time 90 https://pc-11beb4c93548b0b3.onrender.com/ || true
           sleep 5
 
-      - name: Compare today with yesterday
+      - name: Compare with yesterday and refresh today's report
         # The site sits behind the login gate. This token is the only thing the
         # app accepts besides the password, and only on /api/watch/snapshot.
         env:
           WATCH_TOKEN: ${{ secrets.HERVY_SERVICE_TOKEN }}
+          RUN_ORIGIN: ${{ github.event_name }}
+          RUN_ID: ${{ github.run_id }}
         run: |
-          TODAY=$(date -u +%F)
-          if [ -f reports/latest.json ] && grep -q "\"date\": \"$TODAY\"" reports/latest.json; then
-            echo "Already produced today's report ($TODAY) - nothing to do."
-            exit 0
-          fi
-
           cat > /tmp/watch.mjs <<'JS'
           // Daily Hervy price review.
-          // Asks the app for the full brand list at every store, compares it with the
-          // snapshot saved by the previous run, and writes reports/latest.json.
+          // Asks the app for every Hervy product at every store and compares it
+          // with the last snapshot from before today, so a refresh during the
+          // day recomputes the whole day instead of appending to it.
 
           import fs from 'node:fs';
           import path from 'node:path';
 
           const APP = 'https://pc-11beb4c93548b0b3.onrender.com';
           const BRAND = process.env.WATCH_BRAND || 'hervy';
+          const TOKEN = process.env.WATCH_TOKEN || '';
+          const ORIGIN = process.env.RUN_ORIGIN || 'unknown';
+          const RUN_ID = process.env.RUN_ID || '';
           const SNAPSHOT = 'prices/latest.json';
+          const BASELINE = 'prices/baseline.json';
           const REPORT = 'reports/latest.json';
+          const FRESH_HOURS = 3;
           const STORE_AR = { almorshedy: 'المرشدي', hyperone: 'هايبر وان', cairosales: 'كايرو سيلز' };
+
+          function readJson(file) {
+            try {
+              return JSON.parse(fs.readFileSync(file, 'utf8'));
+            } catch {
+              return null;
+            }
+          }
+
+          const today = new Date().toISOString().slice(0, 10);
+
+          // A report younger than three hours is good enough. A later run
+          // re-fetches and replaces the same day's file, so the morning review
+          // is not reading a snapshot from hours ago.
+          const existing = readJson(`reports/${today}.json`);
+          if (existing) {
+            const written = Date.parse(existing.writtenAt || existing.checkedAt || '');
+            if (Number.isFinite(written)) {
+              const ageHours = (Date.now() - written) / 36e5;
+              if (ageHours < FRESH_HOURS) {
+                console.log(`today's report is ${ageHours.toFixed(1)}h old, nothing to do`);
+                process.exit(0);
+              }
+              console.log(`today's report is ${ageHours.toFixed(1)}h old, refreshing it`);
+            }
+          }
 
           async function fetchSnapshot() {
             const url = `${APP}/api/watch/snapshot?brand=${encodeURIComponent(BRAND)}`;
@@ -71,10 +103,7 @@ jobs:
             for (let attempt = 1; attempt <= 3; attempt += 1) {
               try {
                 const res = await fetch(url, {
-                  headers: {
-                    accept: 'application/json',
-                    'x-service-token': process.env.WATCH_TOKEN || '',
-                  },
+                  headers: { accept: 'application/json', 'x-service-token': TOKEN },
                 });
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
                 return await res.json();
@@ -90,21 +119,12 @@ jobs:
             return `${store}:${item.id}`;
           }
 
-          function readJson(file) {
-            try {
-              return JSON.parse(fs.readFileSync(file, 'utf8'));
-            } catch {
-              return null;
-            }
-          }
-
           function pct(oldPrice, newPrice) {
             if (!oldPrice || !newPrice || oldPrice === newPrice) return 0;
             return Math.round(((newPrice - oldPrice) / oldPrice) * 1000) / 10;
           }
 
           const snapshot = await fetchSnapshot();
-          const today = new Date().toISOString().slice(0, 10);
 
           const flat = [];
           for (const store of snapshot.stores ?? []) {
@@ -114,9 +134,24 @@ jobs:
             }
           }
 
-          const previous = readJson(SNAPSHOT);
-          const prevByKey = new Map();
-          for (const row of previous?.items ?? []) prevByKey.set(keyOf(row.store, row), row);
+          // The baseline is the last snapshot from before today, captured once
+          // per day. Every refresh of today's report is measured against that
+          // same state, so the day's file can simply be replaced.
+          const lastRun = readJson(SNAPSHOT);
+          let baseline = readJson(BASELINE);
+          if (!baseline || baseline.forDate !== today) {
+            baseline = {
+              forDate: today,
+              capturedAt: lastRun?.savedAt ?? null,
+              items: lastRun?.items ?? [],
+            };
+            fs.mkdirSync(path.dirname(BASELINE), { recursive: true });
+            fs.writeFileSync(BASELINE, JSON.stringify(baseline, null, 1));
+            console.log(`baseline captured from ${baseline.capturedAt ?? 'nothing'}`);
+          }
+
+          const baseByKey = new Map();
+          for (const row of baseline.items ?? []) baseByKey.set(keyOf(row.store, row), row);
 
           const changes = [];
           const seen = new Set();
@@ -124,9 +159,9 @@ jobs:
           for (const row of flat) {
             const key = keyOf(row.store, row);
             seen.add(key);
-            const before = prevByKey.get(key);
+            const before = baseByKey.get(key);
             if (!before) {
-              if (previous) {
+              if (baseline.capturedAt) {
                 changes.push({
                   kind: 'new',
                   store: row.store,
@@ -168,8 +203,8 @@ jobs:
             }
           }
 
-          if (previous) {
-            for (const row of previous.items ?? []) {
+          if (baseline.capturedAt) {
+            for (const row of baseline.items ?? []) {
               if (seen.has(keyOf(row.store, row))) continue;
               changes.push({
                 kind: 'gone',
@@ -187,11 +222,17 @@ jobs:
 
           changes.sort((a, b) => Math.abs(b.pct) - Math.abs(a.pct));
 
+          const now = new Date().toISOString();
           const report = {
             date: today,
-            checkedAt: snapshot.checkedAt ?? new Date().toISOString(),
+            // checkedAt is the moment the app actually built the snapshot;
+            // writtenAt is when this run wrote the file.
+            checkedAt: snapshot.checkedAt ?? now,
+            writtenAt: now,
+            runOrigin: ORIGIN,
+            runId: RUN_ID,
+            firstRun: !baseline.capturedAt,
             brand: BRAND,
-            firstRun: !previous,
             totals: {
               products: flat.length,
               byStore: Object.fromEntries(
@@ -209,14 +250,15 @@ jobs:
           fs.mkdirSync(path.dirname(REPORT), { recursive: true });
           fs.writeFileSync(
             SNAPSHOT,
-            JSON.stringify({ brand: BRAND, savedAt: new Date().toISOString(), items: flat }, null, 1)
+            JSON.stringify({ brand: BRAND, savedAt: now, items: flat }, null, 1)
           );
           fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
           fs.writeFileSync(`reports/${today}.json`, JSON.stringify(report, null, 1));
 
           console.log(
             `checked ${flat.length} products, ${report.totals.changed} price changes, ` +
-              `${report.totals.new} new, ${report.totals.gone} gone`
+              `${report.totals.new} new, ${report.totals.gone} gone ` +
+              `(origin ${ORIGIN}, snapshot ${report.checkedAt})`
           );
           JS
           node /tmp/watch.mjs
