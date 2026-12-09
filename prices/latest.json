@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-08T17:43:33.119Z",
+ "savedAt": "2026-12-09T04:28:12.947Z",
  "items": [
   {
    "store": "almorshedy",
@@ -571,6 +571,15 @@
   },
   {
    "store": "cairosales",
+   "id": "52625",
+   "name": "هيرفي ستورمى خلاط 1.5 لتر 600 وات 4 سرعات لون أبيض BST-001W",
+   "price": 1530,
+   "oldPrice": 1663,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-white-bst-001w.html"
+  },
+  {
+   "store": "cairosales",
    "id": "52621",
    "name": "هيرفي مكواة بخار بقوة 2800 وات قاعدة من السيراميك لون رمادي SI-003G",
    "price": 1535,
@@ -595,15 +604,6 @@
    "oldPrice": 1668,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/httpscairosalescomensmall-applianceshervy-steam-iron-mega-purple-h-10347html.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "52625",
-   "name": "هيرفي ستورمى خلاط 1.5 لتر 600 وات 4 سرعات لون أبيض BST-001W",
-   "price": 1539,
-   "oldPrice": 1673,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-white-bst-001w.html"
   },
   {
    "store": "cairosales",

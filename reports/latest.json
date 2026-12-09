@@ -1,9 +1,9 @@
 {
- "date": "2026-12-08",
- "checkedAt": "2026-12-08T17:43:33.067Z",
- "writtenAt": "2026-12-08T17:43:33.119Z",
+ "date": "2026-12-09",
+ "checkedAt": "2026-12-09T04:28:12.911Z",
+ "writtenAt": "2026-12-09T04:28:12.947Z",
  "runOrigin": "schedule",
- "runId": "48121534697",
+ "runId": "48228671973",
  "firstRun": false,
  "brand": "hervy",
  "totals": {
@@ -13,10 +13,22 @@
    "hyperone": 6,
    "cairosales": 76
   },
-  "changed": 0,
+  "changed": 1,
   "new": 0,
   "gone": 0,
   "outOfStock": 0
  },
- "changes": []
+ "changes": [
+  {
+   "kind": "price",
+   "store": "cairosales",
+   "storeAr": "كايرو سيلز",
+   "name": "هيرفي ستورمى خلاط 1.5 لتر 600 وات 4 سرعات لون أبيض BST-001W",
+   "oldPrice": 1539,
+   "newPrice": 1530,
+   "pct": -0.6,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-white-bst-001w.html"
+  }
+ ]
 }
