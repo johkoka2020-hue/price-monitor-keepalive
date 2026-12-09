@@ -179,7 +179,7 @@ jobs:
               }
               continue;
             }
-            if (typeof before.price === 'number' && typeof row.price === 'number' && before.price !== row.price) {
+            if (typeof before.price === 'number' && typeof row.price === 'number' && before.price !== row.price && Math.abs(before.price - row.price) >= 1) {
               changes.push({
                 kind: 'price',
                 store: row.store,
