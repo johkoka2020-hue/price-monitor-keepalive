@@ -139,7 +139,10 @@ jobs:
           // same state, so the day's file can simply be replaced.
           const lastRun = readJson(SNAPSHOT);
           let baseline = readJson(BASELINE);
-          if (!baseline || baseline.forDate !== today) {
+          // Whether today's baseline already existed: false here means this run
+          // is the one that opened the day, which is what firstRun records.
+          const baselineWasCurrent = Boolean(baseline && baseline.forDate === today);
+          if (!baselineWasCurrent) {
             baseline = {
               forDate: today,
               capturedAt: lastRun?.savedAt ?? null,
@@ -231,7 +234,7 @@ jobs:
             writtenAt: now,
             runOrigin: ORIGIN,
             runId: RUN_ID,
-            firstRun: !baseline.capturedAt,
+            firstRun: !baselineWasCurrent,
             brand: BRAND,
             totals: {
               products: flat.length,
