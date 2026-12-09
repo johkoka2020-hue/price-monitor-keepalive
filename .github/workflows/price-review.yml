@@ -156,6 +156,27 @@ jobs:
           const baseByKey = new Map();
           for (const row of baseline.items ?? []) baseByKey.set(keyOf(row.store, row), row);
 
+          // Morshedy's listing hides items with zero stock. Before calling an item
+          // gone, ask the store's own product endpoint: a page that still exists is
+          // out of stock, and only a 404 means the product was removed.
+          const flatKeys = new Set(flat.map((r) => keyOf(r.store, r)));
+          for (const row of baseline.items ?? []) {
+            if (row.store !== "almorshedy" || flatKeys.has(keyOf(row.store, row))) continue;
+            const slug = String(row.url ?? "").split("/products/")[1]?.split(/[?#]/)[0];
+            if (!slug) continue;
+            try {
+              const res = await fetch("https://api.almorshedymarts.net/api/products/slug/" + slug, { headers: { accept: "application/json" } });
+              if (res.status === 404) continue;
+              if (!res.ok) throw new Error("HTTP " + res.status);
+              const d = (await res.json())?.data;
+              if (!d) continue;
+              const p = Number(d.currentPrice ?? d.salePrice ?? d.basePrice);
+              flat.push({ ...row, price: Number.isFinite(p) && p > 0 ? Math.round(p * 100) / 100 : row.price, inStock: Number(d.totalStock) > 0 });
+            } catch (err) {
+              console.log("could not verify " + row.name + ": " + err.message + "; keeping its last known state");
+              flat.push({ ...row });
+            }
+          }
           const changes = [];
           const seen = new Set();
 
