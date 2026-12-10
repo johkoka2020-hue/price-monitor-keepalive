@@ -1,6 +1,6 @@
 {
- "forDate": "2026-12-09",
- "capturedAt": "2026-12-08T17:43:33.119Z",
+ "forDate": "2026-12-10",
+ "capturedAt": "2026-12-09T16:40:09.213Z",
  "items": [
   {
    "store": "almorshedy",
@@ -310,15 +310,6 @@
   },
   {
    "store": "almorshedy",
-   "id": "785944",
-   "name": "ميكروويف هيرفي، 30 لتر، 950 وات، ديجيتال - اسود",
-   "price": 6459,
-   "oldPrice": 7159,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervy-microwave-30-liter-950-watt-digital-black"
-  },
-  {
-   "store": "almorshedy",
    "id": "796475",
    "name": "مبرد مياه بثلاجة هيرفي، 2 حنفية،بارد/ساخن، WD-002 - أسود",
    "price": 7035,
@@ -330,7 +321,7 @@
    "store": "hyperone",
    "id": "6223007910033",
    "name": "غلاية مياه ستانلس ستيل هيرفي - 1.7لتر - 2000وات - قاعدة دوارة 360 درجة - أتيكا",
-   "price": 725,
+   "price": 774.99,
    "oldPrice": null,
    "inStock": true,
    "url": "https://www.hyperone.com.eg/ar/product/1-7-2000-6223007910033"
@@ -571,6 +562,15 @@
   },
   {
    "store": "cairosales",
+   "id": "52625",
+   "name": "هيرفي ستورمى خلاط 1.5 لتر 600 وات 4 سرعات لون أبيض BST-001W",
+   "price": 1530,
+   "oldPrice": 1663,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-white-bst-001w.html"
+  },
+  {
+   "store": "cairosales",
    "id": "52621",
    "name": "هيرفي مكواة بخار بقوة 2800 وات قاعدة من السيراميك لون رمادي SI-003G",
    "price": 1535,
@@ -595,15 +595,6 @@
    "oldPrice": 1668,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/httpscairosalescomensmall-applianceshervy-steam-iron-mega-purple-h-10347html.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "52625",
-   "name": "هيرفي ستورمى خلاط 1.5 لتر 600 وات 4 سرعات لون أبيض BST-001W",
-   "price": 1539,
-   "oldPrice": 1673,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-white-bst-001w.html"
   },
   {
    "store": "cairosales",
@@ -1063,6 +1054,15 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-glory-egg-blender-500-watt-white-mgl002.html"
+  },
+  {
+   "store": "almorshedy",
+   "id": "785944",
+   "name": "ميكروويف هيرفي، 30 لتر، 950 وات، ديجيتال - اسود",
+   "price": 6459,
+   "oldPrice": 7159,
+   "inStock": false,
+   "url": "https://almorshedymarts.net/ar/products/hervy-microwave-30-liter-950-watt-digital-black"
   }
  ]
 }
