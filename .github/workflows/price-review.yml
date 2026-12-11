@@ -171,9 +171,19 @@ jobs:
               if (res.status === 404) continue;
               if (!res.ok) throw new Error("HTTP " + res.status);
               const d = (await res.json())?.data;
-              if (!d) continue;
+              // Only a 404 means the product was removed. A 200 without usable
+              // product data is an unanswered question, so the item keeps its
+              // last known state instead of becoming a removal.
+              if (!d) throw new Error('no product data');
               const p = Number(d.currentPrice ?? d.salePrice ?? d.basePrice);
-              flat.push({ ...row, price: Number.isFinite(p) && p > 0 ? Math.round(p * 100) / 100 : row.price, inStock: Number(d.totalStock) > 0 });
+              if (!Number.isFinite(p) || p <= 0) throw new Error('no usable price');
+              const rawStock = d.totalStock;
+              const stock = rawStock === null || rawStock === undefined ? NaN : Number(rawStock);
+              flat.push({
+                ...row,
+                price: Math.round(p * 100) / 100,
+                inStock: Number.isFinite(stock) ? stock > 0 : row.inStock,
+              });
             } catch (err) {
               console.log("could not verify " + row.name + ": " + err.message + "; keeping its last known state");
               flat.push({ ...row });
