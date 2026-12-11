@@ -89,7 +89,9 @@ jobs:
             const written = Date.parse(existing.writtenAt || existing.checkedAt || '');
             if (Number.isFinite(written)) {
               const ageHours = (Date.now() - written) / 36e5;
-              if (ageHours < FRESH_HOURS) {
+              // An incomplete refresh is retried on the next run even inside
+              // the hour, so a short answer never leaves the day flagged.
+              if (!existing.incomplete && ageHours < FRESH_HOURS) {
                 console.log(`today's report is ${ageHours.toFixed(1)}h old, nothing to do`);
                 process.exit(0);
               }
@@ -176,6 +178,63 @@ jobs:
               console.log("could not verify " + row.name + ": " + err.message + "; keeping its last known state");
               flat.push({ ...row });
             }
+          }
+          // A store can answer with a short list (one search term or page
+          // failing) and still look successful. Against the baseline that reads
+          // as a wave of removals, and it would replace the snapshot the next
+          // day is measured from. Treat a short answer as an incomplete refresh:
+          // keep the last good snapshot, report nothing, and retry later.
+          const incomplete = [];
+          if (baseline.capturedAt) {
+            const baseCounts = {};
+            for (const row of baseline.items ?? []) {
+              baseCounts[row.store] = (baseCounts[row.store] ?? 0) + 1;
+            }
+            const flatCounts = {};
+            for (const row of flat) {
+              flatCounts[row.store] = (flatCounts[row.store] ?? 0) + 1;
+            }
+            for (const [store, was] of Object.entries(baseCounts)) {
+              const now = flatCounts[store] ?? 0;
+              if (now === 0) incomplete.push(`${store}: no products (was ${was})`);
+              else if (was >= 5 && now < Math.ceil(was * 0.8))
+                incomplete.push(`${store}: ${now} of ${was} products`);
+            }
+          }
+
+          if (incomplete.length) {
+            const now = new Date().toISOString();
+            const report = {
+              date: today,
+              checkedAt: snapshot.checkedAt ?? now,
+              writtenAt: now,
+              runOrigin: ORIGIN,
+              runId: RUN_ID,
+              firstRun: !baselineWasCurrent,
+              brand: BRAND,
+              incomplete: true,
+              incompleteReason: incomplete.join('; '),
+              totals: {
+                products: flat.length,
+                byStore: Object.fromEntries(
+                  [...new Set(flat.map((r) => r.store))].map((st) => [
+                    st,
+                    flat.filter((r) => r.store === st).length,
+                  ])
+                ),
+                changed: 0,
+                new: 0,
+                gone: 0,
+                outOfStock: 0,
+              },
+              changes: [],
+            };
+            fs.mkdirSync(path.dirname(REPORT), { recursive: true });
+            fs.writeFileSync(REPORT, JSON.stringify(report, null, 1));
+            fs.writeFileSync(`reports/${today}.json`, JSON.stringify(report, null, 1));
+            console.log(`incomplete refresh, nothing compared: ${report.incompleteReason}`);
+            console.log('kept prices/latest.json and reported no changes');
+            process.exit(1);
           }
           const changes = [];
           const seen = new Set();
@@ -290,6 +349,9 @@ jobs:
           node /tmp/watch.mjs
 
       - name: Save the result
+        # Runs even when the refresh reports an incomplete snapshot (exit 1), so
+        # the flagged report reaches the repository instead of being dropped.
+        if: always()
         run: |
           git config user.name "price watch"
           git config user.email "price-watch@users.noreply.github.com"
