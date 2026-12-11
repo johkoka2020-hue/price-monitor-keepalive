@@ -259,8 +259,10 @@ jobs:
             brand: BRAND,
             totals: {
               products: flat.length,
+              // Counted from what was actually compared, so a Morshedy item
+              // re-checked through the product endpoint still shows in its store.
               byStore: Object.fromEntries(
-                (snapshot.stores ?? []).map((s) => [s.retailerId, (s.items ?? []).length])
+                [...new Set(flat.map((r) => r.store))].map((st) => [st, flat.filter((r) => r.store === st).length])
               ),
               changed: changes.filter((c) => c.kind === 'price').length,
               new: changes.filter((c) => c.kind === 'new').length,
