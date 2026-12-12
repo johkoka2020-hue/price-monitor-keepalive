@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-11T16:57:20.493Z",
+ "savedAt": "2026-12-12T04:34:32.444Z",
  "items": [
   {
    "store": "almorshedy",
@@ -679,15 +679,6 @@
   },
   {
    "store": "cairosales",
-   "id": "23687",
-   "name": "هيرفي غلاية مياه بلاستيك 2000 وات 1.7 لتر لون أسود H-10040",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-liter-2000-watt-black-h-10040.html"
-  },
-  {
-   "store": "cairosales",
    "id": "48306",
    "name": "هيرفي كبة 2 لتر 800 وات 6 شفرات من الاستانلس ستيل مع خفاقة بيض و قشارة ثوم لون أزرق H-6223007910880",
    "price": null,
@@ -721,6 +712,15 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-black-6223007910675.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "23687",
+   "name": "هيرفي غلاية مياه بلاستيك 2000 وات 1.7 لتر لون أسود H-10040",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-liter-2000-watt-black-h-10040.html"
   },
   {
    "store": "cairosales",
