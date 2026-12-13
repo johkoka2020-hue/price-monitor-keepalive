@@ -1,10 +1,10 @@
 {
- "date": "2026-12-12",
- "checkedAt": "2026-12-12T16:51:29.303Z",
- "writtenAt": "2026-12-12T16:51:30.318Z",
+ "date": "2026-12-13",
+ "checkedAt": "2026-12-13T04:49:41.235Z",
+ "writtenAt": "2026-12-13T04:49:42.071Z",
  "runOrigin": "schedule",
- "runId": "49000020291",
- "firstRun": false,
+ "runId": "49068470823",
+ "firstRun": true,
  "brand": "hervy",
  "totals": {
   "products": 118,
@@ -13,10 +13,22 @@
    "hyperone": 6,
    "cairosales": 76
   },
-  "changed": 0,
+  "changed": 1,
   "new": 0,
   "gone": 0,
   "outOfStock": 0
  },
- "changes": []
+ "changes": [
+  {
+   "kind": "price",
+   "store": "cairosales",
+   "storeAr": "كايرو سيلز",
+   "name": "هيرفى مفرمه 800 وات 2 لتر 9شفرات لون ازرق C-002-BLU",
+   "oldPrice": 1799,
+   "newPrice": 1919,
+   "pct": 6.7,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-800-watt-9-stainless-steel-blades-blue-c-002-blu.html"
+  }
+ ]
 }
