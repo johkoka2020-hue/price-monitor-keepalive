@@ -189,6 +189,28 @@ jobs:
               flat.push({ ...row });
             }
           }
+          // Hyper One also drops a product from its catalogue search once it is
+          // no longer listed, so absence alone is not proof of removal. Ask the
+          // product page: only a 404 means gone; a page that still answers keeps
+          // the item at the price we last saw.
+          for (const row of baseline.items ?? []) {
+            if (row.store !== "hyperone" || flatKeys.has(keyOf(row.store, row))) continue;
+            const url = String(row.url ?? "");
+            if (!url) continue;
+            try {
+              const res = await fetch(url, {
+                headers: { accept: "text/html", "user-agent": "Mozilla/5.0 (compatible; HervyPriceWatch/1.0)" },
+              });
+              if (res.status === 404) continue;
+              if (!res.ok) throw new Error("HTTP " + res.status);
+              const html = await res.text();
+              const soldOut = /Sold Out|sold out|غير متوفر|نفذ/.test(html);
+              flat.push({ ...row, inStock: soldOut ? false : row.inStock });
+            } catch (err) {
+              console.log("could not verify " + row.name + ": " + err.message + "; keeping its last known state");
+              flat.push({ ...row });
+            }
+          }
           // A store can answer with a short list (one search term or page
           // failing) and still look successful. Against the baseline that reads
           // as a wave of removals, and it would replace the snapshot the next
