@@ -1,10 +1,10 @@
 {
- "date": "2026-12-14",
- "checkedAt": "2026-12-14T17:16:16.509Z",
- "writtenAt": "2026-12-14T17:16:18.142Z",
+ "date": "2026-12-15",
+ "checkedAt": "2026-12-15T04:36:46.166Z",
+ "writtenAt": "2026-12-15T04:36:46.807Z",
  "runOrigin": "schedule",
- "runId": "49345463006",
- "firstRun": false,
+ "runId": "49464295128",
+ "firstRun": true,
  "brand": "hervy",
  "totals": {
   "products": 117,
@@ -15,20 +15,8 @@
   },
   "changed": 0,
   "new": 0,
-  "gone": 1,
+  "gone": 0,
   "outOfStock": 0
  },
- "changes": [
-  {
-   "kind": "gone",
-   "store": "hyperone",
-   "storeAr": "هايبر وان",
-   "name": "مبرد مياه هيرفي - 2 حنفية - ثلاجة - أسود - WD-002",
-   "oldPrice": 7035,
-   "newPrice": null,
-   "pct": 0,
-   "inStock": false,
-   "url": "https://www.hyperone.com.eg/ar/product/wd-2-002-6223007910842"
-  }
- ]
+ "changes": []
 }
