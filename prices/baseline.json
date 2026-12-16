@@ -1,6 +1,6 @@
 {
- "forDate": "2026-12-15",
- "capturedAt": "2026-12-14T17:16:18.142Z",
+ "forDate": "2026-12-16",
+ "capturedAt": "2026-12-15T17:01:22.302Z",
  "items": [
   {
    "store": "almorshedy",
@@ -406,6 +406,15 @@
    "oldPrice": 815,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-400w-5-speed-2-stainless-whisks-doughs-black-hm-001-bk.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "39168",
+   "name": "هيرفي غلاية بلاستيك 1.7 لتر 1500 وات H-10248",
+   "price": 765,
+   "oldPrice": 832,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-l-1500-watt-10248.html"
   },
   {
    "store": "cairosales",
@@ -928,15 +937,6 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-albino-hand-mixer-with-bowl-500-watt-black-mal001.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "39168",
-   "name": "هيرفي غلاية بلاستيك 1.7 لتر 1500 وات H-10248",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-l-1500-watt-10248.html"
   },
   {
    "store": "cairosales",
