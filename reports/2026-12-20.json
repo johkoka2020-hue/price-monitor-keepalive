@@ -1,56 +1,22 @@
 {
  "date": "2026-12-20",
- "checkedAt": "2026-12-20T14:46:10.236Z",
- "writtenAt": "2026-12-20T14:46:15.429Z",
+ "checkedAt": "2026-12-20T16:21:33.580Z",
+ "writtenAt": "2026-12-20T16:21:35.295Z",
  "runOrigin": "schedule",
- "runId": "50639293932",
+ "runId": "50649505832",
  "firstRun": false,
  "brand": "hervy",
  "totals": {
-  "products": 114,
+  "products": 117,
   "byStore": {
    "almorshedy": 36,
    "hyperone": 5,
-   "cairosales": 73
+   "cairosales": 76
   },
   "changed": 0,
   "new": 0,
-  "gone": 3,
+  "gone": 0,
   "outOfStock": 0
  },
- "changes": [
-  {
-   "kind": "gone",
-   "store": "cairosales",
-   "storeAr": "كايرو سيلز",
-   "name": "هيرفى مفرمه 800 وات 2 لتر 9شفرات لون ازرق C-002-BLU",
-   "oldPrice": 1919,
-   "newPrice": null,
-   "pct": 0,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-800-watt-9-stainless-steel-blades-blue-c-002-blu.html"
-  },
-  {
-   "kind": "gone",
-   "store": "cairosales",
-   "storeAr": "كايرو سيلز",
-   "name": "هيرفى مبرد مياه 2 حنفية بحافظة لون اسود WD-001-10835",
-   "oldPrice": 5759,
-   "newPrice": null,
-   "pct": 0,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/water-dispenser/water-dispenser/hervy-point-water-dispenser-2-tabs-with-cabinet-black-wd-001-10835.html"
-  },
-  {
-   "kind": "gone",
-   "store": "cairosales",
-   "storeAr": "كايرو سيلز",
-   "name": "هيرفى مبرد مياه 2 حنفية بثلاجة لون اسود WD-002-10842",
-   "oldPrice": 6435,
-   "newPrice": null,
-   "pct": 0,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/water-dispenser/water-dispenser/hervy-point-water-dispenser-2tabs-with-refrigerator-black-wd-002-10842.html"
-  }
- ]
+ "changes": []
 }
