@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-20T12:55:28.751Z",
+ "savedAt": "2026-12-20T14:46:15.429Z",
  "items": [
   {
    "store": "almorshedy",
@@ -625,15 +625,6 @@
   },
   {
    "store": "cairosales",
-   "id": "49679",
-   "name": "هيرفى مفرمه 800 وات 2 لتر 9شفرات لون ازرق C-002-BLU",
-   "price": 1919,
-   "oldPrice": 2086,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-800-watt-9-stainless-steel-blades-blue-c-002-blu.html"
-  },
-  {
-   "store": "cairosales",
    "id": "42588",
    "name": "هيرفي محضر طعام 1000 وات 1.5 لتر H-6223007910729",
    "price": 3409,
@@ -652,30 +643,12 @@
   },
   {
    "store": "cairosales",
-   "id": "46903",
-   "name": "هيرفى مبرد مياه 2 حنفية بحافظة لون اسود WD-001-10835",
-   "price": 5759,
-   "oldPrice": 6399,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/water-dispenser/water-dispenser/hervy-point-water-dispenser-2-tabs-with-cabinet-black-wd-001-10835.html"
-  },
-  {
-   "store": "cairosales",
    "id": "48300",
    "name": "هيرفي فرن ميكروويف سعة 30 لتر950 وات ديجيتال أسود MCSH001-6223007910767",
    "price": 6145,
    "oldPrice": 6828,
    "inStock": true,
    "url": "https://cairosales.com/ar/microwaves/hervy-microwave-oven-30-l-950-w-digital-black-mcsh001-6223007910767.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "46905",
-   "name": "هيرفى مبرد مياه 2 حنفية بثلاجة لون اسود WD-002-10842",
-   "price": 6435,
-   "oldPrice": 6995,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/water-dispenser/water-dispenser/hervy-point-water-dispenser-2tabs-with-refrigerator-black-wd-002-10842.html"
   },
   {
    "store": "cairosales",
