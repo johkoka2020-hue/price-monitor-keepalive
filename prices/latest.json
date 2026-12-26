@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-25T16:15:45.980Z",
+ "savedAt": "2026-12-26T03:43:03.239Z",
  "items": [
   {
    "store": "almorshedy",
@@ -370,15 +370,6 @@
    "oldPrice": 521,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-trio-plastic-kettle-1l-white-6223007910323.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "39172",
-   "name": "هيرفي فينتو شفاط زجاج 15 سم GVF001",
-   "price": 539,
-   "oldPrice": 586,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/kitchen-bath-hoods/hervy-vento-glass-hood-15-cm-gvf001.html"
   },
   {
    "store": "cairosales",
@@ -766,6 +757,15 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-pro-act-stainless-steel-hand-blender-1000-watt-black-6223007910682.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "39172",
+   "name": "هيرفي فينتو شفاط زجاج 15 سم GVF001",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/kitchen-bath-hoods/hervy-vento-glass-hood-15-cm-gvf001.html"
   },
   {
    "store": "cairosales",

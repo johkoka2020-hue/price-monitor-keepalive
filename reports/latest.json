@@ -1,10 +1,10 @@
 {
- "date": "2026-12-25",
- "checkedAt": "2026-12-25T16:15:45.128Z",
- "writtenAt": "2026-12-25T16:15:45.980Z",
+ "date": "2026-12-26",
+ "checkedAt": "2026-12-26T03:43:02.354Z",
+ "writtenAt": "2026-12-26T03:43:03.239Z",
  "runOrigin": "schedule",
- "runId": "51812970775",
- "firstRun": false,
+ "runId": "51891904912",
+ "firstRun": true,
  "brand": "hervy",
  "totals": {
   "products": 117,
@@ -16,7 +16,19 @@
   "changed": 0,
   "new": 0,
   "gone": 0,
-  "outOfStock": 0
+  "outOfStock": 1
  },
- "changes": []
+ "changes": [
+  {
+   "kind": "out_of_stock",
+   "store": "cairosales",
+   "storeAr": "كايرو سيلز",
+   "name": "هيرفي فينتو شفاط زجاج 15 سم GVF001",
+   "oldPrice": 539,
+   "newPrice": null,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/kitchen-bath-hoods/hervy-vento-glass-hood-15-cm-gvf001.html"
+  }
+ ]
 }
