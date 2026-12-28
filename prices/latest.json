@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-28T08:52:37.856Z",
+ "savedAt": "2026-12-28T16:26:54.536Z",
  "items": [
   {
    "store": "almorshedy",
@@ -199,15 +199,6 @@
    "oldPrice": 1569,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-b-011-mixer-1-6-liters-600-watt-white-1126241200017"
-  },
-  {
-   "store": "almorshedy",
-   "id": "794707",
-   "name": "هاند بلندر هيرفي، مزود بمضرب بيض وكبة، 1000 وات، H-6223007910682 - اسود",
-   "price": 1505,
-   "oldPrice": 1784,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervy-h-6223007910682-hand-blender-with-egg-beater-and-chopper-1000-watt-black"
   },
   {
    "store": "almorshedy",
@@ -751,12 +742,12 @@
   },
   {
    "store": "cairosales",
-   "id": "50763",
-   "name": "هيرفي هاند بلندر بقوة 500 وات، متغير السرعة، كوب خفق سعة 600 مل تركواز HB-E03T",
+   "id": "41176",
+   "name": "هيرفي برو أكت خلاط يدوي ستانلس ستيل 1000 وات لون أسود H-6223007910682",
    "price": null,
    "oldPrice": null,
    "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-blender-500w-variable-speed-600ml-whisking-cup-turquoise-hb-e03t.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-pro-act-stainless-steel-hand-blender-1000-watt-black-6223007910682.html"
   },
   {
    "store": "cairosales",
@@ -769,6 +760,24 @@
   },
   {
    "store": "cairosales",
+   "id": "39170",
+   "name": "هيرفي فينتو شفاط 25 بشبكة VE-10422",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/kitchen-bath-hoods/hervy-vento-hood-25-with-grille-ve-10422.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "50763",
+   "name": "هيرفي هاند بلندر بقوة 500 وات، متغير السرعة، كوب خفق سعة 600 مل تركواز HB-E03T",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-blender-500w-variable-speed-600ml-whisking-cup-turquoise-hb-e03t.html"
+  },
+  {
+   "store": "cairosales",
    "id": "50719",
    "name": "هيرفي هاند بلندر 5 في1 بقدرة 1200 واط سرعة قابلة للتعديل يشمل وعاء خفق سعة 600 مل وعاء تقطيع سعة 700 مل اللون الأسود HB-G05",
    "price": null,
@@ -778,12 +787,12 @@
   },
   {
    "store": "cairosales",
-   "id": "41176",
-   "name": "هيرفي برو أكت خلاط يدوي ستانلس ستيل 1000 وات لون أسود H-6223007910682",
+   "id": "39169",
+   "name": "هيرفي فينتو شفاط 25 بدون شبكة VE-10439",
    "price": null,
    "oldPrice": null,
    "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-pro-act-stainless-steel-hand-blender-1000-watt-black-6223007910682.html"
+   "url": "https://cairosales.com/ar/kitchen-bath-hoods/hervy-vento-hood-25-without-grille-ve-10439.html"
   },
   {
    "store": "cairosales",
@@ -796,12 +805,12 @@
   },
   {
    "store": "cairosales",
-   "id": "23699",
-   "name": "هيرفي مضرب بيض 500 وات لون أسود H-10118",
+   "id": "23698",
+   "name": "هيرفي مضرب بيض 500 وات لون أبيض H-10156",
    "price": null,
    "oldPrice": null,
    "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-glory-hand-mixer-500-watt-black-h-10118.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-glory-hand-mixer-500-watt-h-10156.html"
   },
   {
    "store": "cairosales",
@@ -832,21 +841,12 @@
   },
   {
    "store": "cairosales",
-   "id": "23698",
-   "name": "هيرفي مضرب بيض 500 وات لون أبيض H-10156",
+   "id": "23699",
+   "name": "هيرفي مضرب بيض 500 وات لون أسود H-10118",
    "price": null,
    "oldPrice": null,
    "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-glory-hand-mixer-500-watt-h-10156.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "26006",
-   "name": "هيرفي البينو مضرب بيض بالعجان 500 وات لون أسود MAL001",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-albino-hand-mixer-with-bowl-500-watt-black-mal001.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-glory-hand-mixer-500-watt-black-h-10118.html"
   },
   {
    "store": "cairosales",
@@ -856,6 +856,15 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-sparky-chopper-800-watt-stainless-h-10088.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "26005",
+   "name": "هيرفي ديجو خلاط يدوى 800 وات HBDI002",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-diju-hand-blender-800-watt-black-hbdi002.html"
   },
   {
    "store": "cairosales",
@@ -913,48 +922,12 @@
   },
   {
    "store": "cairosales",
-   "id": "26005",
-   "name": "هيرفي ديجو خلاط يدوى 800 وات HBDI002",
+   "id": "26006",
+   "name": "هيرفي البينو مضرب بيض بالعجان 500 وات لون أسود MAL001",
    "price": null,
    "oldPrice": null,
    "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-diju-hand-blender-800-watt-black-hbdi002.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "26008",
-   "name": "هيرفي سباركى كبة استانلس 800 وات CSP001",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-sparky-chopper-800-watt-csp001.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "39170",
-   "name": "هيرفي فينتو شفاط 25 بشبكة VE-10422",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/kitchen-bath-hoods/hervy-vento-hood-25-with-grille-ve-10422.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "39162",
-   "name": "هيرفي ماكسي خلاط 400 وات بمطحنتين لون موف BMA004",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-maxi-blender-400-watt-2-spice-grinder-purple-bma004.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "39169",
-   "name": "هيرفي فينتو شفاط 25 بدون شبكة VE-10439",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/kitchen-bath-hoods/hervy-vento-hood-25-without-grille-ve-10439.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-albino-hand-mixer-with-bowl-500-watt-black-mal001.html"
   },
   {
    "store": "cairosales",
@@ -994,12 +967,12 @@
   },
   {
    "store": "cairosales",
-   "id": "31210",
-   "name": "هيرفي مضرب بيض جلوري 500 وات لون ابيض MGL002",
+   "id": "39162",
+   "name": "هيرفي ماكسي خلاط 400 وات بمطحنتين لون موف BMA004",
    "price": null,
    "oldPrice": null,
    "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-glory-egg-blender-500-watt-white-mgl002.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-maxi-blender-400-watt-2-spice-grinder-purple-bma004.html"
   },
   {
    "store": "cairosales",
@@ -1009,6 +982,15 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-hand-blender-group-extra-white-6223007910316.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "26008",
+   "name": "هيرفي سباركى كبة استانلس 800 وات CSP001",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-sparky-chopper-800-watt-csp001.html"
   },
   {
    "store": "cairosales",
@@ -1045,6 +1027,24 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-diju-hand-blender-800-watt-white-hbdi001.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "31210",
+   "name": "هيرفي مضرب بيض جلوري 500 وات لون ابيض MGL002",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-glory-egg-blender-500-watt-white-mgl002.html"
+  },
+  {
+   "store": "almorshedy",
+   "id": "794707",
+   "name": "هاند بلندر هيرفي، مزود بمضرب بيض وكبة، 1000 وات، H-6223007910682 - اسود",
+   "price": 1505,
+   "oldPrice": 1784,
+   "inStock": false,
+   "url": "https://almorshedymarts.net/ar/products/hervy-h-6223007910682-hand-blender-with-egg-beater-and-chopper-1000-watt-black"
   },
   {
    "store": "almorshedy",
