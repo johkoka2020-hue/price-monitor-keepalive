@@ -1,10 +1,10 @@
 {
- "date": "2026-12-28",
- "checkedAt": "2026-12-28T16:26:53.512Z",
- "writtenAt": "2026-12-28T16:26:54.536Z",
- "runOrigin": "schedule",
- "runId": "52336522635",
- "firstRun": false,
+ "date": "2026-12-29",
+ "checkedAt": "2026-12-29T06:45:15.322Z",
+ "writtenAt": "2026-12-29T06:45:16.677Z",
+ "runOrigin": "workflow_dispatch",
+ "runId": "52466598875",
+ "firstRun": true,
  "brand": "hervy",
  "totals": {
   "products": 117,
@@ -16,19 +16,7 @@
   "changed": 0,
   "new": 0,
   "gone": 0,
-  "outOfStock": 1
+  "outOfStock": 0
  },
- "changes": [
-  {
-   "kind": "out_of_stock",
-   "store": "almorshedy",
-   "storeAr": "المرشدي",
-   "name": "هاند بلندر هيرفي، مزود بمضرب بيض وكبة، 1000 وات، H-6223007910682 - اسود",
-   "oldPrice": 1505,
-   "newPrice": 1505,
-   "pct": 0,
-   "inStock": false,
-   "url": "https://almorshedymarts.net/ar/products/hervy-h-6223007910682-hand-blender-with-egg-beater-and-chopper-1000-watt-black"
-  }
- ]
+ "changes": []
 }

@@ -1,6 +1,6 @@
 {
- "forDate": "2026-12-28",
- "capturedAt": "2026-12-27T17:18:03.934Z",
+ "forDate": "2026-12-29",
+ "capturedAt": "2026-12-28T16:26:54.536Z",
  "items": [
   {
    "store": "almorshedy",
@@ -199,15 +199,6 @@
    "oldPrice": 1569,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-b-011-mixer-1-6-liters-600-watt-white-1126241200017"
-  },
-  {
-   "store": "almorshedy",
-   "id": "794707",
-   "name": "هاند بلندر هيرفي، مزود بمضرب بيض وكبة، 1000 وات، H-6223007910682 - اسود",
-   "price": 1505,
-   "oldPrice": 1784,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervy-h-6223007910682-hand-blender-with-egg-beater-and-chopper-1000-watt-black"
   },
   {
    "store": "almorshedy",
@@ -1045,6 +1036,15 @@
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-glory-egg-blender-500-watt-white-mgl002.html"
+  },
+  {
+   "store": "almorshedy",
+   "id": "794707",
+   "name": "هاند بلندر هيرفي، مزود بمضرب بيض وكبة، 1000 وات، H-6223007910682 - اسود",
+   "price": 1505,
+   "oldPrice": 1784,
+   "inStock": false,
+   "url": "https://almorshedymarts.net/ar/products/hervy-h-6223007910682-hand-blender-with-egg-beater-and-chopper-1000-watt-black"
   },
   {
    "store": "almorshedy",
