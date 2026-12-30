@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
- "checkedAt": "2026-12-30T07:50:29.683Z",
- "writtenAt": "2026-12-30T07:50:30.870Z",
- "runOrigin": "workflow_dispatch",
- "runId": "52706218638",
- "firstRun": true,
+ "checkedAt": "2026-12-30T10:31:04.070Z",
+ "writtenAt": "2026-12-30T10:31:05.924Z",
+ "runOrigin": "schedule",
+ "runId": "52731158632",
+ "firstRun": false,
  "brand": "hervy",
  "totals": {
   "products": 117,
