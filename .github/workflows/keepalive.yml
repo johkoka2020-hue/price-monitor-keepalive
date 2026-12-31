@@ -7,12 +7,27 @@ name: Keep the price monitor awake
 #
 # Kept in its own public repo on purpose: public-repo Actions minutes are free,
 # so this ping never uses up the private repo's monthly minutes.
+#
+# This ping also starts the daily price review. GitHub drops most of the review
+# workflow's own cron slots (two mornings in a row produced no run at all), so
+# whenever today's report is missing or more than three hours old, this job asks
+# for one. A dispatch made with the workflow token does start a run.
 
 
 on:
   schedule:
     - cron: '*/10 * * * *'
   workflow_dispatch:
+    inputs:
+      force_review:
+        description: Start the price review even if today's report is fresh
+        type: boolean
+        default: false
+
+
+permissions:
+  actions: write
+  contents: read
 
 
 jobs:
@@ -23,3 +38,40 @@ jobs:
         run: |
           code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 https://pc-11beb4c93548b0b3.onrender.com/ || true)
           echo "HTTP $code"
+
+      - name: Start the price review when today's report is missing or stale
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force_review }}
+        run: |
+          today=$(date -u +%Y-%m-%d)
+          body=$(curl -s --max-time 30 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/reports/${today}.json?cb=$(date +%s)" || true)
+          written=$(printf '%s' "$body" | jq -r '.writtenAt // empty' 2>/dev/null || true)
+
+          needed=1
+          if [ -n "$written" ]; then
+            age=$(( $(date -u +%s) - $(date -u -d "$written" +%s) ))
+            echo "today's report was written ${age}s ago"
+            if [ "$age" -lt 10800 ]; then needed=0; fi
+          else
+            echo "no report for ${today} yet"
+          fi
+
+          if [ "$FORCE" = "true" ]; then
+            echo "forced by the run's input"
+            needed=1
+          fi
+
+          if [ "$needed" = "0" ]; then
+            echo "today's report is fresh, nothing to start"
+            exit 0
+          fi
+
+          running=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow price-review.yml --limit 1 --json status --jq '.[0].status // empty' || true)
+          if [ "$running" = "queued" ] || [ "$running" = "in_progress" ]; then
+            echo "a review run is already ${running}, not starting another"
+            exit 0
+          fi
+
+          gh workflow run price-review.yml --repo "$GITHUB_REPOSITORY" --ref main
+          echo "asked for a price review"
