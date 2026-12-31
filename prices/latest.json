@@ -1,13 +1,13 @@
 {
  "brand": "hervy",
- "savedAt": "2026-12-31T18:07:02.729Z",
+ "savedAt": "2026-12-31T23:56:29.517Z",
  "items": [
   {
    "store": "almorshedy",
    "id": "795554",
    "name": "غلاية كهرباء هيرفي، 2 لتر، 1500 وات - فضي أسود",
-   "price": 579,
-   "oldPrice": 699,
+   "price": 699,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-electric-kettle-2-liter-1500-watt-silver-black"
   },
@@ -15,26 +15,17 @@
    "store": "almorshedy",
    "id": "784509",
    "name": "شفاط حائط هيرفى فينتو جلاس، 15 سم - ابيض",
-   "price": 599,
-   "oldPrice": 699,
+   "price": 699,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-vento-glass-wall-hood-15-cm-white"
   },
   {
    "store": "almorshedy",
-   "id": "794160",
-   "name": "هاند بلندر هيرفي، 400 وات - ابيض رمادي",
-   "price": 615,
-   "oldPrice": 950,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervey-hand-blender-400-watt-white-grey"
-  },
-  {
-   "store": "almorshedy",
    "id": "784510",
    "name": "شفاط حائط هيرفى فينتو جلاس، 20 سم، 25 وات - ابيض",
-   "price": 749,
-   "oldPrice": 799,
+   "price": 799,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-vento-glass-wall-hood-20-cm-25-watt-white"
   },
@@ -42,8 +33,8 @@
    "store": "almorshedy",
    "id": "794157",
    "name": "مضرب بيض هيرفي، 400 وات، HM-001 - أسود",
-   "price": 819,
-   "oldPrice": 869,
+   "price": 869,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-hm-001-hand-mixer-400-watt-black"
   },
@@ -51,8 +42,8 @@
    "store": "almorshedy",
    "id": "795949",
    "name": "غلاية كهرباء مارتي هيرفي، 2 لتر، 2000 وات، H-10064 - فضي أسود",
-   "price": 855,
-   "oldPrice": 909,
+   "price": 909,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-marty-h-10064-electric-kettle-2-liter-2000-watt-silver-black"
   },
@@ -60,8 +51,8 @@
    "store": "almorshedy",
    "id": "795555",
    "name": "غلاية مياه كهربائية هيرفي، 1.7 لتر، 1500 وات - ابيض",
-   "price": 855,
-   "oldPrice": 909,
+   "price": 909,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-electric-kettle-1-7-liter-1500-watt-white"
   },
@@ -69,35 +60,35 @@
    "store": "almorshedy",
    "id": "794156",
    "name": "هاند بلندر هيرفي، 450 وات، 600 مل، HB-01 - فضي",
-   "price": 885,
-   "oldPrice": 939,
+   "price": 939,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-hb-01-hand-blender-450-watt-600-ml-silver"
   },
   {
    "store": "almorshedy",
+   "id": "794160",
+   "name": "هاند بلندر هيرفي، 400 وات - ابيض رمادي",
+   "price": 950,
+   "oldPrice": null,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervey-hand-blender-400-watt-white-grey"
+  },
+  {
+   "store": "almorshedy",
    "id": "796192",
    "name": "مكواة بخار هيرفي فيردي، 2200 وات، بقاعدة سيراميك، 10026 - ابيض بنفسجي",
-   "price": 909,
-   "oldPrice": 1119,
+   "price": 1119,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-verdi-10026-steam-iron-2200-watt-with-ceramic-base-white-purple"
   },
   {
    "store": "almorshedy",
-   "id": "794151",
-   "name": "هاند بلندر اكسترا هيرفي، 700 مل، 400 وات - أبيض",
-   "price": 939,
-   "oldPrice": 1300,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervey-extra-hand-blender-700-ml-400-watt-white"
-  },
-  {
-   "store": "almorshedy",
    "id": "794159",
    "name": "مضرب بيض هيرفي، 400 وات، HM-002 -  اسود",
-   "price": 1100,
-   "oldPrice": 1169,
+   "price": 1169,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-hm-002-egg-beater-400-watt-black"
   },
@@ -105,17 +96,26 @@
    "store": "almorshedy",
    "id": "784508",
    "name": "شفاط حائط هيرفى فينتو، اتجاهين، 25 سم، بدون بشبكة - ابيض",
-   "price": 1105,
-   "oldPrice": 1175,
+   "price": 1175,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-vento-wall-hood-2-direction-25-cm-without-grid-white"
   },
   {
    "store": "almorshedy",
+   "id": "794488",
+   "name": "شفاط حائط هيرفى فينتو، اتجاهين، 25 سم، بشبكة - ابيض",
+   "price": 1199,
+   "oldPrice": null,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervy-vento-wall-hood-2-direction-25-cm-with-grid-white"
+  },
+  {
+   "store": "almorshedy",
    "id": "794153",
    "name": "خلاط كهربائي مع 2 مطحنة هيرفي، 400 وات - موف",
-   "price": 1115,
-   "oldPrice": 1234,
+   "price": 1234,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/1126241200008"
   },
@@ -123,8 +123,8 @@
    "store": "almorshedy",
    "id": "794152",
    "name": "خلاط ماكسي هيرفي، 400 وات، 1.6 لتر - أسود",
-   "price": 1115,
-   "oldPrice": 1234,
+   "price": 1234,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-maxy-blender-400-watts-1-6-liters-black"
   },
@@ -132,26 +132,17 @@
    "store": "almorshedy",
    "id": "794698",
    "name": "مضرب يدوي جلوري هيرفي، 500 وات، HM-002 - اسود",
-   "price": 1129,
-   "oldPrice": 1260,
+   "price": 1260,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-hm-002-glory-hand-mixer-500-watt-black"
   },
   {
    "store": "almorshedy",
-   "id": "794488",
-   "name": "شفاط حائط هيرفى فينتو، اتجاهين، 25 سم، بشبكة - ابيض",
-   "price": 1129,
-   "oldPrice": 1199,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervy-vento-wall-hood-2-direction-25-cm-with-grid-white"
-  },
-  {
-   "store": "almorshedy",
    "id": "796527",
    "name": "بوتاجاز مسطح كهربائي هيرفي، 1 شعلة، 1500 وات، H-10279 - فضي",
-   "price": 1205,
-   "oldPrice": 1279,
+   "price": 1279,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-h-10279-electric-hot-plate-1-burner-1500-watt-silver"
   },
@@ -159,8 +150,8 @@
    "store": "almorshedy",
    "id": "794705",
    "name": "هاند بلندر تاكو هيرفي، 1000 وات، 600 مل  - أسود",
-   "price": 1229,
-   "oldPrice": 1364,
+   "price": 1364,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-tako-hand-blender-1000-watt-600-ml-black"
   },
@@ -168,8 +159,8 @@
    "store": "almorshedy",
    "id": "1011647",
    "name": "مكواة بخار هيرفي، 2200 وات، SI-002 - أسود",
-   "price": 1329,
-   "oldPrice": 1415,
+   "price": 1415,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-si-002-steam-iron-2200-watt-black-1149241200007"
   },
@@ -177,53 +168,44 @@
    "store": "almorshedy",
    "id": "794490",
    "name": "كبة بمضرب كريمة هيرفي، 700 وات، 2 لتر، C-001 - أسود",
-   "price": 1385,
-   "oldPrice": 1469,
+   "price": 1469,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-c-001-chopper-with-cream-beater-700-watt-2-liter-black"
   },
   {
    "store": "almorshedy",
-   "id": "794489",
-   "name": "كبة بمقشرة ثوم هيرفي، 700 وات، 2 لتر، C-001 - أسود",
-   "price": 1409,
-   "oldPrice": 1689,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervey-c-001-chopper-with-garlic-peeler-700-watt-2-liter-black"
-  },
-  {
-   "store": "almorshedy",
    "id": "1011478",
    "name": "خلاط هيرفي، 1.6 لتر، 600 وات، B-011 - ابيض",
-   "price": 1479,
-   "oldPrice": 1569,
+   "price": 1569,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-b-011-mixer-1-6-liters-600-watt-white-1126241200017"
   },
   {
    "store": "almorshedy",
-   "id": "796195",
-   "name": "مكواه بالبخار هيرفي، 300 مل، 2800 وات، Mega - ابيض بترولي",
-   "price": 1515,
-   "oldPrice": 1709,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/1149241200004"
-  },
-  {
-   "store": "almorshedy",
    "id": "1011648",
    "name": "مكواة بخار هيرفي، 2800 وات، SI-003 - رمادي",
-   "price": 1579,
-   "oldPrice": 1679,
+   "price": 1679,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-si-003-steam-iron-2800-watt-grey-1149241200008"
   },
   {
    "store": "almorshedy",
+   "id": "794489",
+   "name": "كبة بمقشرة ثوم هيرفي، 700 وات، 2 لتر، C-001 - أسود",
+   "price": 1689,
+   "oldPrice": null,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervey-c-001-chopper-with-garlic-peeler-700-watt-2-liter-black"
+  },
+  {
+   "store": "almorshedy",
    "id": "1011479",
    "name": "هاند بلندر هيرفي، 600 مل، 1200 وات، HB-S01 - فضي أسود",
-   "price": 1599,
-   "oldPrice": 1699,
+   "price": 1699,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-hb-s01-hand-blender-600-ml-1200-watt-silver-black-1126241200018"
   },
@@ -231,17 +213,26 @@
    "store": "almorshedy",
    "id": "796194",
    "name": "مكواة بخار هيرفي، 2800 وات - بنفسجي",
-   "price": 1609,
-   "oldPrice": 1709,
+   "price": 1709,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-steam-iron-2800-watt-purple"
   },
   {
    "store": "almorshedy",
+   "id": "796195",
+   "name": "مكواه بالبخار هيرفي، 300 مل، 2800 وات، Mega - ابيض بترولي",
+   "price": 1709,
+   "oldPrice": null,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/1149241200004"
+  },
+  {
+   "store": "almorshedy",
    "id": "794155",
    "name": "خلاط كهربائي ستورمي هيرفي، 600 وات، 1.5 لتر  - أسود",
-   "price": 1695,
-   "oldPrice": 1799,
+   "price": 1799,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-stormy-electric-blender-600-watt-1-5-liter-black"
   },
@@ -249,8 +240,8 @@
    "store": "almorshedy",
    "id": "794147",
    "name": "خلاط كهربائي هيرفي ستورمى، 600 وات، 1.5 لتر، مع مطحنة و كبة، H-10095 - ابيض",
-   "price": 1695,
-   "oldPrice": 1799,
+   "price": 1799,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-stormy-h-10095-electric-blender-600-watt-1-5-liter-with-grinder-and-chopper-white"
   },
@@ -258,8 +249,8 @@
    "store": "almorshedy",
    "id": "795267",
    "name": "كبة هرفى سباركى، 800 وات، 2 لتر، سرعتين - اسود فضى",
-   "price": 1695,
-   "oldPrice": 1799,
+   "price": 1799,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-sparky-chopper-800-watt-2-liters-2-speed-black-silver"
   },
@@ -267,8 +258,8 @@
    "store": "almorshedy",
    "id": "796526",
    "name": "بوتاجاز مسطح كهربائي 2 عين هيرفي، 2250 وات - فضي",
-   "price": 2015,
-   "oldPrice": 2139,
+   "price": 2139,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-electric-hot-plate-2-eyes-2250-watt-silver"
   },
@@ -276,8 +267,8 @@
    "store": "almorshedy",
    "id": "794491",
    "name": "كبة بمقشرة ثوم هيرفي، 800 وات، 2 لتر،  C-002 - أزرق",
-   "price": 2015,
-   "oldPrice": 2139,
+   "price": 2139,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-c-002-chopper-with-garlic-peeler-800-watt-2-liter-blue"
   },
@@ -285,8 +276,8 @@
    "store": "almorshedy",
    "id": "794154",
    "name": "محضر طعام هيرفي، 1000 وات، سرعتان، H-10071 - أبيض",
-   "price": 3509,
-   "oldPrice": 3727,
+   "price": 3727,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-h-10071-food-processor-1000-watt-2-speeds-white"
   },
@@ -294,8 +285,8 @@
    "store": "almorshedy",
    "id": "796474",
    "name": "مبرد مياه هيرفي، بحافظة، 2 حنفية،بارد/ساخن، WD-001 - أسود فضي",
-   "price": 6299,
-   "oldPrice": 6999,
+   "price": 6999,
+   "oldPrice": null,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-wd-001-water-dispenser-with-case-2-taps-cold-hot-black-silver"
   },
@@ -1039,9 +1030,18 @@
   },
   {
    "store": "almorshedy",
+   "id": "794151",
+   "name": "هاند بلندر اكسترا هيرفي، 700 مل، 400 وات - أبيض",
+   "price": 1300,
+   "oldPrice": 1300,
+   "inStock": false,
+   "url": "https://almorshedymarts.net/ar/products/hervey-extra-hand-blender-700-ml-400-watt-white"
+  },
+  {
+   "store": "almorshedy",
    "id": "794707",
    "name": "هاند بلندر هيرفي، مزود بمضرب بيض وكبة، 1000 وات، H-6223007910682 - اسود",
-   "price": 1505,
+   "price": 1784,
    "oldPrice": 1784,
    "inStock": false,
    "url": "https://almorshedymarts.net/ar/products/hervy-h-6223007910682-hand-blender-with-egg-beater-and-chopper-1000-watt-black"
@@ -1050,7 +1050,7 @@
    "store": "almorshedy",
    "id": "785944",
    "name": "ميكروويف هيرفي، 30 لتر، 950 وات، ديجيتال - اسود",
-   "price": 6459,
+   "price": 7159,
    "oldPrice": 7159,
    "inStock": false,
    "url": "https://almorshedymarts.net/ar/products/hervy-microwave-30-liter-950-watt-digital-black"
