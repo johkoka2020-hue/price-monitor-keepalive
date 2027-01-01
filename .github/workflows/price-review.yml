@@ -175,7 +175,12 @@ jobs:
               // product data is an unanswered question, so the item keeps its
               // last known state instead of becoming a removal.
               if (!d) throw new Error('no product data');
-              const p = Number(d.currentPrice ?? d.salePrice ?? d.basePrice);
+              const discounted =
+                d.hasDiscount === true ||
+                (typeof d.discountPercentage === 'number' && d.discountPercentage > 0);
+              const p = Number(
+                discounted ? d.salePrice ?? d.currentPrice : d.currentPrice ?? d.salePrice ?? d.basePrice
+              );
               if (!Number.isFinite(p) || p <= 0) throw new Error('no usable price');
               const rawStock = d.totalStock;
               const stock = rawStock === null || rawStock === undefined ? NaN : Number(rawStock);
