@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-01",
+ "checkedAt": "2027-01-01T03:31:13.805Z",
+ "writtenAt": "2027-01-01T03:31:18.297Z",
+ "runOrigin": "workflow_dispatch",
+ "runId": "53082541376",
+ "firstRun": true,
+ "brand": "hervy",
+ "totals": {
+  "products": 117,
+  "byStore": {
+   "almorshedy": 36,
+   "hyperone": 5,
+   "cairosales": 76
+  },
+  "changed": 2,
+  "new": 0,
+  "gone": 0,
+  "outOfStock": 1
+ },
+ "changes": [
+  {
+   "kind": "price",
+   "store": "almorshedy",
+   "storeAr": "المرشدي",
+   "name": "ميكروويف هيرفي، 30 لتر، 950 وات، ديجيتال - اسود",
+   "oldPrice": 6459,
+   "newPrice": 7159,
+   "pct": 10.8,
+   "inStock": false,
+   "url": "https://almorshedymarts.net/ar/products/hervy-microwave-30-liter-950-watt-digital-black"
+  },
+  {
+   "kind": "price",
+   "store": "cairosales",
+   "storeAr": "كايرو سيلز",
+   "name": "هيرفى مفرمه 800 وات 2 لتر 9شفرات لون ازرق C-002-BLU",
+   "oldPrice": 1919,
+   "newPrice": 2000,
+   "pct": 4.2,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-800-watt-9-stainless-steel-blades-blue-c-002-blu.html"
+  },
+  {
+   "kind": "out_of_stock",
+   "store": "almorshedy",
+   "storeAr": "المرشدي",
+   "name": "هاند بلندر اكسترا هيرفي، 700 مل، 400 وات - أبيض",
+   "oldPrice": 939,
+   "newPrice": 939,
+   "pct": 0,
+   "inStock": false,
+   "url": "https://almorshedymarts.net/ar/products/hervey-extra-hand-blender-700-ml-400-watt-white"
+  }
+ ]
+}
