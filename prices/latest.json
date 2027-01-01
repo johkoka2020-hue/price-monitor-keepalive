@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2027-01-01T03:31:18.297Z",
+ "savedAt": "2027-01-01T10:54:34.681Z",
  "items": [
   {
    "store": "almorshedy",
@@ -600,8 +600,8 @@
    "store": "cairosales",
    "id": "49112",
    "name": "هيرفي كبة 2 لتر 800 وات 9 شفرات من الاستانلس ستيل لون أسود C-002",
-   "price": 1919,
-   "oldPrice": 2086,
+   "price": 2000,
+   "oldPrice": 2174,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-2-lites-800-watt-9-stainless-steel-blades-black-c-002.html"
   },
@@ -625,21 +625,21 @@
   },
   {
    "store": "cairosales",
-   "id": "42588",
-   "name": "هيرفي محضر طعام 1000 وات 1.5 لتر H-6223007910729",
-   "price": 3409,
-   "oldPrice": 3705,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-food-processor-1000-watt-15-l-6223007910729.html"
-  },
-  {
-   "store": "cairosales",
    "id": "23702",
    "name": "هيرفي مالتي اكت كيتشن ماشين 1000 وات H-10071",
    "price": 3409,
    "oldPrice": 3705,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-multi-act-kitchen-machine-1000-watt-h-10071.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "42588",
+   "name": "هيرفي محضر طعام 1000 وات 1.5 لتر H-6223007910729",
+   "price": 3549,
+   "oldPrice": 3858,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-food-processor-1000-watt-15-l-6223007910729.html"
   },
   {
    "store": "cairosales",
