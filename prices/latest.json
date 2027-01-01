@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2027-01-01T10:54:34.681Z",
+ "savedAt": "2027-01-01T18:49:33.056Z",
  "items": [
   {
    "store": "almorshedy",
@@ -244,15 +244,6 @@
    "oldPrice": 1799,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-stormy-h-10095-electric-blender-600-watt-1-5-liter-with-grinder-and-chopper-white"
-  },
-  {
-   "store": "almorshedy",
-   "id": "795267",
-   "name": "كبة هرفى سباركى، 800 وات، 2 لتر، سرعتين - اسود فضى",
-   "price": 1695,
-   "oldPrice": 1799,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervy-sparky-chopper-800-watt-2-liters-2-speed-black-silver"
   },
   {
    "store": "almorshedy",
@@ -1036,6 +1027,15 @@
    "oldPrice": 1300,
    "inStock": false,
    "url": "https://almorshedymarts.net/ar/products/hervey-extra-hand-blender-700-ml-400-watt-white"
+  },
+  {
+   "store": "almorshedy",
+   "id": "795267",
+   "name": "كبة هرفى سباركى، 800 وات، 2 لتر، سرعتين - اسود فضى",
+   "price": 1695,
+   "oldPrice": 1799,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervy-sparky-chopper-800-watt-2-liters-2-speed-black-silver"
   },
   {
    "store": "almorshedy",
