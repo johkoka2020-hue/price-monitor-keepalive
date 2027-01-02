@@ -8,10 +8,17 @@ name: Keep the price monitor awake
 # Kept in its own public repo on purpose: public-repo Actions minutes are free,
 # so this ping never uses up the private repo's monthly minutes.
 #
-# This ping also starts the daily price review. GitHub drops most of the review
-# workflow's own cron slots (two mornings in a row produced no run at all), so
-# whenever today's report is missing or more than three hours old, this job asks
-# for one. A dispatch made with the workflow token does start a run.
+# This ping also starts the price review. GitHub drops most of the review
+# workflow's own cron slots, so whenever today's report is missing or more than
+# an hour old, this job asks for one. A dispatch made with the workflow token
+# does start a run.
+#
+# GitHub drops most of THIS workflow's slots too: fires arrive four to eight
+# hours apart, so a report can be six hours old by the time the morning is read.
+# That is why a run that lands before the morning slot now holds until 07:30 UTC
+# (09:30 Cairo) and starts the review there. Only the newest run holds: a later
+# ping cancels it and takes over the wait, and a wait longer than one job may
+# live passes the timer on to a fresh run.
 
 
 on:
@@ -30,9 +37,15 @@ permissions:
   contents: read
 
 
+concurrency:
+  group: keepalive
+  cancel-in-progress: true
+
+
 jobs:
   ping:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
     steps:
       - name: Ping the live site
         run: |
@@ -52,7 +65,7 @@ jobs:
           if [ -n "$written" ]; then
             age=$(( $(date -u +%s) - $(date -u -d "$written" +%s) ))
             echo "today's report was written ${age}s ago"
-            if [ "$age" -lt 10800 ]; then needed=0; fi
+            if [ "$age" -lt 3600 ]; then needed=0; fi
           else
             echo "no report for ${today} yet"
           fi
@@ -75,3 +88,39 @@ jobs:
 
           gh workflow run price-review.yml --repo "$GITHUB_REPOSITORY" --ref main
           echo "asked for a price review"
+
+      - name: Hold the wait until the morning slot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          now=$(date -u +%s)
+          target=$(date -u -d "today 07:30" +%s)
+          if [ "$now" -ge "$target" ]; then
+            echo "the morning slot has already passed today"
+            exit 0
+          fi
+
+          wait=$(( target - now ))
+          echo "holding ${wait}s until $(date -u -d @${target} +%FT%TZ)"
+
+          # GitHub cuts a job off at six hours, so a longer wait hands the timer
+          # to a fresh run instead of dying on the way.
+          max_hold=$(( 5 * 3600 ))
+          if [ "$wait" -gt "$max_hold" ]; then
+            sleep "$max_hold"
+            gh workflow run keepalive.yml --repo "$GITHUB_REPOSITORY" --ref main
+            echo "passed the timer to a fresh run"
+            exit 0
+          fi
+
+          sleep "$wait"
+
+          echo "morning slot reached at $(date -u +%FT%TZ)"
+          running=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow price-review.yml --limit 1 --json status --jq '.[0].status // empty' || true)
+          if [ "$running" = "queued" ] || [ "$running" = "in_progress" ]; then
+            echo "a review run is already ${running}"
+            exit 0
+          fi
+
+          gh workflow run price-review.yml --repo "$GITHUB_REPOSITORY" --ref main
+          echo "started the morning review"
