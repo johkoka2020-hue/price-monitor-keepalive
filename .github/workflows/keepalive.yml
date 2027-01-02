@@ -15,10 +15,11 @@ name: Keep the price monitor awake
 #
 # GitHub drops most of THIS workflow's slots too: fires arrive four to eight
 # hours apart, so a report can be six hours old by the time the morning is read.
-# That is why a run that lands before the morning slot now holds until 07:30 UTC
-# (09:30 Cairo) and starts the review there. Only the newest run holds: a later
-# ping cancels it and takes over the wait, and a wait longer than one job may
-# live passes the timer on to a fresh run.
+# That is why a run now holds the wait until the next 07:30 UTC (09:30 Cairo)
+# and starts the review there, whatever hour it landed at. Only the newest run
+# holds: a later ping cancels it and takes over the wait, and a wait longer than
+# one job may live passes the timer on to a fresh run. One run anywhere in the
+# day is enough to keep the timer alive.
 
 
 on:
@@ -96,8 +97,7 @@ jobs:
           now=$(date -u +%s)
           target=$(date -u -d "today 07:30" +%s)
           if [ "$now" -ge "$target" ]; then
-            echo "the morning slot has already passed today"
-            exit 0
+            target=$(date -u -d "tomorrow 07:30" +%s)
           fi
 
           wait=$(( target - now ))
