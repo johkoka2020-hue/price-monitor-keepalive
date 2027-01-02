@@ -1,6 +1,6 @@
 {
  "brand": "hervy",
- "savedAt": "2027-01-02T10:08:21.000Z",
+ "savedAt": "2027-01-02T14:37:35.755Z",
  "items": [
   {
    "store": "almorshedy",
@@ -373,21 +373,21 @@
   },
   {
    "store": "cairosales",
-   "id": "48398",
-   "name": "هيرفي مضرب بيض 400 وات 5 سرعات لون أسود HM-001-BK",
-   "price": 750,
-   "oldPrice": 815,
-   "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-400w-5-speed-2-stainless-whisks-doughs-black-hm-001-bk.html"
-  },
-  {
-   "store": "cairosales",
    "id": "39168",
    "name": "هيرفي غلاية بلاستيك 1.7 لتر 1500 وات H-10248",
    "price": 765,
    "oldPrice": 832,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-l-1500-watt-10248.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "48398",
+   "name": "هيرفي مضرب بيض 400 وات 5 سرعات لون أسود HM-001-BK",
+   "price": 785,
+   "oldPrice": 853,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-400w-5-speed-2-stainless-whisks-doughs-black-hm-001-bk.html"
   },
   {
    "store": "cairosales",
