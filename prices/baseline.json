@@ -1,13 +1,13 @@
 {
- "forDate": "2027-01-01",
- "capturedAt": "2026-12-30T21:39:43.426Z",
+ "forDate": "2027-01-02",
+ "capturedAt": "2027-01-01T18:49:33.056Z",
  "items": [
   {
    "store": "almorshedy",
    "id": "795554",
    "name": "غلاية كهرباء هيرفي، 2 لتر، 1500 وات - فضي أسود",
    "price": 579,
-   "oldPrice": 619,
+   "oldPrice": 699,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-electric-kettle-2-liter-1500-watt-silver-black"
   },
@@ -16,7 +16,7 @@
    "id": "784509",
    "name": "شفاط حائط هيرفى فينتو جلاس، 15 سم - ابيض",
    "price": 599,
-   "oldPrice": 639,
+   "oldPrice": 699,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-vento-glass-wall-hood-15-cm-white"
   },
@@ -82,15 +82,6 @@
    "oldPrice": 1119,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervey-verdi-10026-steam-iron-2200-watt-with-ceramic-base-white-purple"
-  },
-  {
-   "store": "almorshedy",
-   "id": "794151",
-   "name": "هاند بلندر اكسترا هيرفي، 700 مل، 400 وات - أبيض",
-   "price": 939,
-   "oldPrice": 1300,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervey-extra-hand-blender-700-ml-400-watt-white"
   },
   {
    "store": "almorshedy",
@@ -253,15 +244,6 @@
    "oldPrice": 1799,
    "inStock": true,
    "url": "https://almorshedymarts.net/ar/products/hervy-stormy-h-10095-electric-blender-600-watt-1-5-liter-with-grinder-and-chopper-white"
-  },
-  {
-   "store": "almorshedy",
-   "id": "795267",
-   "name": "كبة هرفى سباركى، 800 وات، 2 لتر، سرعتين - اسود فضى",
-   "price": 1695,
-   "oldPrice": 1799,
-   "inStock": true,
-   "url": "https://almorshedymarts.net/ar/products/hervy-sparky-chopper-800-watt-2-liters-2-speed-black-silver"
   },
   {
    "store": "almorshedy",
@@ -481,6 +463,15 @@
   },
   {
    "store": "cairosales",
+   "id": "48400",
+   "name": "هيرفي مضرب بيض 500 وات 5 سرعات + تربو لون أسود HM-002",
+   "price": 1099,
+   "oldPrice": 1195,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-500w-5-speed-turbo-stainless-steel-body-black-hm-002.html"
+  },
+  {
+   "store": "cairosales",
    "id": "42593",
    "name": "هيرفي سخان كهربائي 1 شعلة 1500 وات H-10279",
    "price": 1155,
@@ -600,8 +591,8 @@
    "store": "cairosales",
    "id": "49112",
    "name": "هيرفي كبة 2 لتر 800 وات 9 شفرات من الاستانلس ستيل لون أسود C-002",
-   "price": 1919,
-   "oldPrice": 2086,
+   "price": 2000,
+   "oldPrice": 2174,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-2-lites-800-watt-9-stainless-steel-blades-black-c-002.html"
   },
@@ -609,19 +600,19 @@
    "store": "cairosales",
    "id": "49679",
    "name": "هيرفى مفرمه 800 وات 2 لتر 9شفرات لون ازرق C-002-BLU",
-   "price": 1919,
-   "oldPrice": 2086,
+   "price": 2000,
+   "oldPrice": 2174,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-800-watt-9-stainless-steel-blades-blue-c-002-blu.html"
   },
   {
    "store": "cairosales",
-   "id": "42588",
-   "name": "هيرفي محضر طعام 1000 وات 1.5 لتر H-6223007910729",
-   "price": 3409,
-   "oldPrice": 3705,
+   "id": "50719",
+   "name": "هيرفي هاند بلندر 5 في1 بقدرة 1200 واط سرعة قابلة للتعديل يشمل وعاء خفق سعة 600 مل وعاء تقطيع سعة 700 مل اللون الأسود HB-G05",
+   "price": 2119,
+   "oldPrice": 2303,
    "inStock": true,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-food-processor-1000-watt-15-l-6223007910729.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-blender-51-1200-w-variable-speed-whisking-cup-600-ml-chopper-700-ml-black-hb-g05.html"
   },
   {
    "store": "cairosales",
@@ -631,6 +622,15 @@
    "oldPrice": 3705,
    "inStock": true,
    "url": "https://cairosales.com/ar/small-appliances/hervy-multi-act-kitchen-machine-1000-watt-h-10071.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "42588",
+   "name": "هيرفي محضر طعام 1000 وات 1.5 لتر H-6223007910729",
+   "price": 3549,
+   "oldPrice": 3858,
+   "inStock": true,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-food-processor-1000-watt-15-l-6223007910729.html"
   },
   {
    "store": "cairosales",
@@ -661,57 +661,12 @@
   },
   {
    "store": "cairosales",
-   "id": "23687",
-   "name": "هيرفي غلاية مياه بلاستيك 2000 وات 1.7 لتر لون أسود H-10040",
+   "id": "42591",
+   "name": "هيرفي مضرب بيض 500 وات MGL001",
    "price": null,
    "oldPrice": null,
    "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-liter-2000-watt-black-h-10040.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "48266",
-   "name": "هيرفي ستورمى خلاط 1.5 لتر 600 وات 4 سرعات لون أسود H-6223007910675",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-black-6223007910675.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "48306",
-   "name": "هيرفي كبة 2 لتر 800 وات 6 شفرات من الاستانلس ستيل مع خفاقة بيض و قشارة ثوم لون أزرق H-6223007910880",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-2-lites-800-watt-6-stainless-steel-blades-with-cream-beater-and-garlic-peeler-blue-6223007910880.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "48302",
-   "name": "هيرفي مروحة حائط 18 بوصة 75 وات 3 سرعات 6 شفرات مع ريموت كنترول لون أسود WF-001",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-wall-fan-18-75-w-3-speeds-6-blades-with-remote-control-black-wf-001.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "48301",
-   "name": "هيرفي مروحة ستاند 18 بوصة 75 وات 3 سرعات 6 شفرات أسود SF-001",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-stand-fan-18-75-watt-3-speeds-6-blades-black-sf-001.html"
-  },
-  {
-   "store": "cairosales",
-   "id": "48400",
-   "name": "هيرفي مضرب بيض 500 وات 5 سرعات + تربو لون أسود HM-002",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-500w-5-speed-turbo-stainless-steel-body-black-hm-002.html"
+   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-500-watt-mgl001.html"
   },
   {
    "store": "cairosales",
@@ -724,21 +679,48 @@
   },
   {
    "store": "cairosales",
-   "id": "42591",
-   "name": "هيرفي مضرب بيض 500 وات MGL001",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-mixer-500-watt-mgl001.html"
-  },
-  {
-   "store": "cairosales",
    "id": "42590",
    "name": "هيرفي مكواة جافة 1000 وات H-10262",
    "price": null,
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-dry-iron-1000-watt-10262.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "48266",
+   "name": "هيرفي ستورمى خلاط 1.5 لتر 600 وات 4 سرعات لون أسود H-6223007910675",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-stormy-blender-15-liters-600-watt-4-speeds-black-6223007910675.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "48301",
+   "name": "هيرفي مروحة ستاند 18 بوصة 75 وات 3 سرعات 6 شفرات أسود SF-001",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-stand-fan-18-75-watt-3-speeds-6-blades-black-sf-001.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "48302",
+   "name": "هيرفي مروحة حائط 18 بوصة 75 وات 3 سرعات 6 شفرات مع ريموت كنترول لون أسود WF-001",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-wall-fan-18-75-w-3-speeds-6-blades-with-remote-control-black-wf-001.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "48306",
+   "name": "هيرفي كبة 2 لتر 800 وات 6 شفرات من الاستانلس ستيل مع خفاقة بيض و قشارة ثوم لون أزرق H-6223007910880",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-chopper-2-lites-800-watt-6-stainless-steel-blades-with-cream-beater-and-garlic-peeler-blue-6223007910880.html"
   },
   {
    "store": "cairosales",
@@ -760,21 +742,21 @@
   },
   {
    "store": "cairosales",
-   "id": "50719",
-   "name": "هيرفي هاند بلندر 5 في1 بقدرة 1200 واط سرعة قابلة للتعديل يشمل وعاء خفق سعة 600 مل وعاء تقطيع سعة 700 مل اللون الأسود HB-G05",
-   "price": null,
-   "oldPrice": null,
-   "inStock": false,
-   "url": "https://cairosales.com/ar/small-appliances/hervy-hand-blender-51-1200-w-variable-speed-whisking-cup-600-ml-chopper-700-ml-black-hb-g05.html"
-  },
-  {
-   "store": "cairosales",
    "id": "41176",
    "name": "هيرفي برو أكت خلاط يدوي ستانلس ستيل 1000 وات لون أسود H-6223007910682",
    "price": null,
    "oldPrice": null,
    "inStock": false,
    "url": "https://cairosales.com/ar/small-appliances/hervy-pro-act-stainless-steel-hand-blender-1000-watt-black-6223007910682.html"
+  },
+  {
+   "store": "cairosales",
+   "id": "23687",
+   "name": "هيرفي غلاية مياه بلاستيك 2000 وات 1.7 لتر لون أسود H-10040",
+   "price": null,
+   "oldPrice": null,
+   "inStock": false,
+   "url": "https://cairosales.com/ar/small-appliances/hervy-plastic-kettle-17-liter-2000-watt-black-h-10040.html"
   },
   {
    "store": "cairosales",
@@ -1039,6 +1021,24 @@
   },
   {
    "store": "almorshedy",
+   "id": "794151",
+   "name": "هاند بلندر اكسترا هيرفي، 700 مل، 400 وات - أبيض",
+   "price": 939,
+   "oldPrice": 1300,
+   "inStock": false,
+   "url": "https://almorshedymarts.net/ar/products/hervey-extra-hand-blender-700-ml-400-watt-white"
+  },
+  {
+   "store": "almorshedy",
+   "id": "795267",
+   "name": "كبة هرفى سباركى، 800 وات، 2 لتر، سرعتين - اسود فضى",
+   "price": 1695,
+   "oldPrice": 1799,
+   "inStock": true,
+   "url": "https://almorshedymarts.net/ar/products/hervy-sparky-chopper-800-watt-2-liters-2-speed-black-silver"
+  },
+  {
+   "store": "almorshedy",
    "id": "794707",
    "name": "هاند بلندر هيرفي، مزود بمضرب بيض وكبة، 1000 وات، H-6223007910682 - اسود",
    "price": 1505,
@@ -1050,7 +1050,7 @@
    "store": "almorshedy",
    "id": "785944",
    "name": "ميكروويف هيرفي، 30 لتر، 950 وات، ديجيتال - اسود",
-   "price": 6459,
+   "price": 7159,
    "oldPrice": 7159,
    "inStock": false,
    "url": "https://almorshedymarts.net/ar/products/hervy-microwave-30-liter-950-watt-digital-black"
